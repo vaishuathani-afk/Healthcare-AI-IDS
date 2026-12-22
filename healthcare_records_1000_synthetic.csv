@@ -1,0 +1,1001 @@
+Patient_ID,Doctor_ID,Diagnosis,Treatment,Medication,Department,Patient_Name,Gender,Birth_Date,Age,Blood_Group,Allergies,Severity,Admission_Date,Record_Status
+HGI00001,D112,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Arjun Pawar,Female,1959-12-28,66,B-,Dust,High,2025-01-26,Under observation
+HGI00002,D110,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Neha Das,Female,1998-12-05,27,A+,Pollen,Low,2025-03-31,Ongoing treatment
+HGI00003,D109,Osteoarthritis,Physiotherapy and mobility assessment,Physiotherapy,Orthopaedics,Nisha Desai,Other,2004-01-04,22,O+,Peanuts,Moderate,2025-01-28,Follow-up required
+HGI00004,D112,Chronic kidney disease,Renal clinic follow-up,Renal care plan,Nephrology,Aishwarya Naik,Male,1950-08-01,76,AB+,Dust,Low,2025-06-13,Follow-up required
+HGI00005,D102,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Aishwarya Jadhav,Male,1958-04-28,68,AB+,None recorded,High,2026-01-25,Discharged
+HGI00006,D102,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Vikram Mishra,Other,1961-03-14,65,AB-,Peanuts,High,2026-01-23,Under observation
+HGI00007,D113,Type 2 diabetes,Lifestyle management and follow-up,Metformin,Endocrinology,Meera Bhat,Female,2009-04-29,17,B-,Pollen,Moderate,2025-08-22,Follow-up required
+HGI00008,D103,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Pooja Saxena,Male,2007-01-12,19,B-,Penicillin,High,2026-01-09,Under observation
+HGI00009,D109,Urinary tract infection,Clinical review and follow-up,Antibiotic therapy,Urology,Sahana Khan,Female,2006-12-19,19,O-,Shellfish,Moderate,2025-06-25,Ongoing treatment
+HGI00010,D104,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Sahana Bhat,Male,1979-02-04,47,O+,Penicillin,Low,2025-02-27,Ongoing treatment
+HGI00011,D104,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Priya Naik,Male,2000-11-19,25,O-,Dust,Moderate,2025-11-19,Ongoing treatment
+HGI00012,D105,Migraine,Neurology review,Paracetamol,Neurology,Aarav Jadhav,Other,2000-05-12,26,O+,Dairy,Low,2026-07-06,Ongoing treatment
+HGI00013,D113,Osteoarthritis,Physiotherapy and mobility assessment,Physiotherapy,Orthopaedics,Aditya Desai,Female,1994-04-11,32,B+,Dust,High,2025-04-04,Discharged
+HGI00014,D107,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Aadhya Desai,Other,1955-09-13,71,AB+,None recorded,High,2026-01-30,Under observation
+HGI00015,D113,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Priya Sharma,Female,1998-03-05,28,AB+,Shellfish,Low,2025-10-01,Discharged
+HGI00016,D113,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Pranav Chavan,Other,1973-08-18,53,A-,Penicillin,High,2026-05-28,Ongoing treatment
+HGI00017,D109,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Sneha Chavan,Other,1983-07-19,43,AB-,Unknown,Low,2025-06-15,Under observation
+HGI00018,D104,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Diya Shetty,Female,1982-07-26,44,A-,Pollen,High,2025-11-11,Discharged
+HGI00019,D113,Coronary artery disease,Cardiac monitoring and lifestyle review,Cardiac care plan,Cardiology,Kavya Gowda,Female,1956-03-17,70,O-,Dust,Moderate,2026-06-30,Discharged
+HGI00020,D112,Migraine,Neurology review,Paracetamol,Neurology,Ira Mehta,Male,1998-05-20,28,AB-,Unknown,High,2025-07-25,Discharged
+HGI00021,D102,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Shruti Iyer,Female,1972-03-29,54,B-,Peanuts,Low,2025-08-19,Under observation
+HGI00022,D104,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Manoj Das,Female,2006-08-14,20,AB-,Pollen,High,2025-03-02,Ongoing treatment
+HGI00023,D104,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Nisha Patil,Other,2010-01-07,16,O-,Peanuts,Moderate,2026-05-13,Discharged
+HGI00024,D111,Migraine,Neurology review,Paracetamol,Neurology,Manoj Pawar,Male,1958-06-18,68,O+,Shellfish,Moderate,2025-04-10,Under observation
+HGI00025,D102,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Aditya Mishra,Male,2008-08-16,18,AB-,Pollen,Low,2026-10-24,Ongoing treatment
+HGI00026,D103,Migraine,Neurology review,Paracetamol,Neurology,Pooja Hegde,Female,1998-02-11,28,AB+,Unknown,Low,2026-04-05,Under observation
+HGI00027,D101,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Aadhya Verma,Female,1999-05-17,27,B-,Dust,Moderate,2025-04-11,Discharged
+HGI00028,D115,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Ishaan Nair,Female,1969-03-06,57,O+,None recorded,Moderate,2026-02-15,Follow-up required
+HGI00029,D107,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Deepa Mane,Female,1990-10-27,36,B-,Penicillin,Low,2025-10-20,Under observation
+HGI00030,D112,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Sanjay Hegde,Female,1998-08-23,28,A+,Unknown,High,2025-03-04,Ongoing treatment
+HGI00031,D114,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Aarav Mane,Female,1995-07-24,31,A-,Peanuts,Moderate,2025-03-24,Under observation
+HGI00032,D110,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Ira Mehta 32,Other,2001-02-09,25,A-,Shellfish,High,2025-09-10,Follow-up required
+HGI00033,D111,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Priya Reddy,Female,1973-05-24,53,AB+,Shellfish,Low,2025-07-29,Follow-up required
+HGI00034,D101,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Aditya Iyer,Other,1978-05-14,48,A-,Pollen,High,2025-03-16,Ongoing treatment
+HGI00035,D115,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Aishwarya Bhat,Female,1973-10-17,53,B-,Dairy,Moderate,2025-05-16,Ongoing treatment
+HGI00036,D110,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Pooja Khan,Other,1998-09-26,28,AB+,Pollen,Low,2025-11-06,Follow-up required
+HGI00037,D103,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Naveen Desai,Male,1959-08-09,67,B-,Dairy,Low,2026-07-21,Follow-up required
+HGI00038,D115,Osteoarthritis,Physiotherapy and mobility assessment,Physiotherapy,Orthopaedics,Meera Das,Female,1993-10-30,33,O+,Penicillin,Low,2025-09-15,Under observation
+HGI00039,D105,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Shruti Jadhav,Other,1961-09-26,65,O-,Shellfish,High,2026-10-15,Under observation
+HGI00040,D109,Hypertension,Blood pressure monitoring,Amlodipine,Cardiology,Aishwarya Khan,Male,1956-10-01,70,B+,Shellfish,Low,2025-06-02,Under observation
+HGI00041,D115,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Kavya Das,Female,1982-09-18,44,B-,Pollen,Moderate,2025-02-10,Discharged
+HGI00042,D114,Urinary tract infection,Clinical review and follow-up,Antibiotic therapy,Urology,Ananya Reddy,Female,1963-11-13,63,O+,None recorded,Low,2025-08-31,Follow-up required
+HGI00043,D105,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Sanjay Khan,Other,1986-12-09,39,A-,Shellfish,Low,2025-09-12,Discharged
+HGI00044,D106,Migraine,Neurology review,Paracetamol,Neurology,Neha Das 44,Female,1967-11-27,58,B-,None recorded,High,2026-04-17,Ongoing treatment
+HGI00045,D114,Hypothyroidism,Thyroid function monitoring,Levothyroxine,Endocrinology,Shruti Sharma,Male,1979-06-14,47,AB-,Shellfish,High,2025-10-13,Follow-up required
+HGI00046,D103,Type 2 diabetes,Routine diabetes review,Metformin,Endocrinology,Sanjay Naik,Male,1960-05-07,66,A+,Pollen,High,2025-09-25,Discharged
+HGI00047,D110,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Sahana Rao,Male,1978-02-21,48,B-,Penicillin,Low,2026-03-23,Discharged
+HGI00048,D111,Type 2 diabetes,Routine diabetes review,Metformin,Endocrinology,Pranav Kulkarni,Other,1996-08-23,30,B-,Dairy,Moderate,2026-07-06,Under observation
+HGI00049,D106,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Deepa Das,Other,1979-08-16,47,AB+,Penicillin,High,2026-10-01,Discharged
+HGI00050,D109,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Aishwarya Chavan,Female,1986-02-06,40,O+,Shellfish,High,2025-10-30,Ongoing treatment
+HGI00051,D107,Urinary tract infection,Clinical review and follow-up,Antibiotic therapy,Urology,Arjun Mane,Male,2001-01-21,25,AB+,Peanuts,Moderate,2025-11-05,Follow-up required
+HGI00052,D111,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Vikram Reddy,Other,1989-08-20,37,O-,Dust,High,2026-03-29,Under observation
+HGI00053,D110,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Sneha Rao,Female,1996-03-30,30,B-,Penicillin,Low,2026-10-11,Ongoing treatment
+HGI00054,D104,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Sneha Naik,Other,1952-03-11,74,A-,Unknown,Moderate,2025-02-17,Ongoing treatment
+HGI00055,D107,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Naveen Desai 55,Female,1984-06-13,42,A+,Pollen,Moderate,2026-05-22,Ongoing treatment
+HGI00056,D101,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Nisha Mane,Female,1996-06-20,30,O-,Dust,Moderate,2026-04-21,Follow-up required
+HGI00057,D114,Chronic kidney disease,Renal clinic follow-up,Renal care plan,Nephrology,Priya Chavan,Other,1989-09-15,37,O-,Dust,High,2026-09-20,Discharged
+HGI00058,D114,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Sneha Mane,Other,1973-04-03,53,O-,Peanuts,Moderate,2025-09-11,Discharged
+HGI00059,D105,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Varun Mishra,Male,1975-08-20,51,A-,Dust,Low,2025-08-29,Ongoing treatment
+HGI00060,D102,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Ananya Mishra,Male,1963-09-17,63,AB-,Unknown,Moderate,2025-08-08,Under observation
+HGI00061,D115,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Kavya Chavan,Other,1987-09-11,39,O+,Unknown,Low,2026-02-03,Follow-up required
+HGI00062,D109,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Aadhya Mishra,Male,1984-12-27,41,B-,Penicillin,Moderate,2026-03-06,Discharged
+HGI00063,D111,Type 2 diabetes,Routine diabetes review,Metformin,Endocrinology,Shruti Nair,Male,1984-11-20,41,B+,Unknown,Low,2025-12-11,Under observation
+HGI00064,D110,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Neha Mane,Female,1985-05-08,41,O+,Dust,Moderate,2026-08-30,Ongoing treatment
+HGI00065,D106,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Sneha Iyer,Male,1973-05-04,53,AB-,Dairy,Moderate,2026-01-24,Follow-up required
+HGI00066,D114,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Meera Shetty,Male,1987-10-27,39,A+,None recorded,Moderate,2025-09-16,Ongoing treatment
+HGI00067,D101,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Aadhya Gowda,Female,1956-02-27,70,B-,None recorded,High,2026-10-30,Ongoing treatment
+HGI00068,D111,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Aarav Kulkarni,Other,1961-04-29,65,B-,Unknown,High,2026-04-30,Follow-up required
+HGI00069,D110,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Ishaan Nair 69,Female,1983-02-04,43,AB+,Pollen,High,2025-06-21,Under observation
+HGI00070,D111,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Aishwarya Jadhav 70,Male,1977-12-27,48,B-,Pollen,High,2026-08-13,Ongoing treatment
+HGI00071,D113,Hypertension,Blood pressure monitoring,Amlodipine,Cardiology,Priya Das,Other,1977-01-21,49,A+,Dairy,High,2026-09-07,Discharged
+HGI00072,D109,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Varun Khan,Female,1983-03-31,43,O+,Unknown,Low,2025-03-12,Discharged
+HGI00073,D112,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Ira Shetty,Male,2007-01-08,19,B+,Penicillin,High,2026-04-16,Discharged
+HGI00074,D105,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Ananya Mane,Female,1989-01-28,37,A-,Penicillin,Moderate,2026-08-30,Ongoing treatment
+HGI00075,D110,Chronic kidney disease,Renal clinic follow-up,Renal care plan,Nephrology,Sneha Verma,Male,1991-09-10,35,A+,Unknown,Moderate,2026-08-07,Ongoing treatment
+HGI00076,D113,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Neha Khan,Male,1969-01-11,57,AB+,Penicillin,High,2025-12-30,Under observation
+HGI00077,D104,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Shruti Reddy,Male,1967-02-21,59,B-,Unknown,High,2025-03-29,Discharged
+HGI00078,D105,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Pooja Chavan,Male,1951-07-20,75,B-,Penicillin,High,2025-04-06,Follow-up required
+HGI00079,D106,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Varun Kulkarni,Other,1999-08-28,27,AB-,Dairy,High,2026-06-28,Discharged
+HGI00080,D104,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Pranav Hegde,Other,1977-07-05,49,B-,Dairy,Low,2025-09-15,Ongoing treatment
+HGI00081,D105,Migraine,Neurology review,Paracetamol,Neurology,Diya Verma,Female,1969-05-31,57,B-,Penicillin,Low,2026-05-11,Follow-up required
+HGI00082,D112,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Varun Desai,Male,1977-02-12,49,A+,None recorded,High,2025-01-15,Follow-up required
+HGI00083,D114,Dermatitis,Dermatology review,Topical treatment,Dermatology,Priya Mane,Female,1961-04-30,65,A+,Penicillin,Moderate,2026-10-16,Discharged
+HGI00084,D101,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Deepa Das 84,Male,1980-07-26,46,A-,Pollen,Moderate,2025-07-08,Discharged
+HGI00085,D111,Hypertension,Blood pressure monitoring,Amlodipine,Cardiology,Ananya Verma,Female,2001-10-07,25,B+,Penicillin,Low,2026-10-07,Ongoing treatment
+HGI00086,D110,Hypertension,Routine cardiac review,Amlodipine,Cardiology,Varun Joshi,Other,2000-01-25,26,B-,Shellfish,Moderate,2026-03-03,Discharged
+HGI00087,D105,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Meera Saxena,Other,2002-10-19,24,A-,Peanuts,High,2026-03-16,Ongoing treatment
+HGI00088,D103,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Sneha Patil,Female,2009-04-01,17,A-,Dust,Low,2025-03-25,Discharged
+HGI00089,D105,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Nisha Gowda,Female,2003-04-11,23,AB+,Penicillin,High,2026-04-27,Discharged
+HGI00090,D113,Hypertension,Routine cardiac review,Amlodipine,Cardiology,Aishwarya Khan 90,Other,1970-12-10,55,B-,Shellfish,Low,2025-09-28,Ongoing treatment
+HGI00091,D114,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Ira Desai,Female,1963-05-15,63,A+,Dust,Moderate,2025-09-30,Follow-up required
+HGI00092,D112,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Karan Saxena,Other,1961-02-26,65,O+,Penicillin,High,2026-04-25,Discharged
+HGI00093,D101,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Naveen Reddy,Other,1957-03-20,69,AB-,Penicillin,Low,2026-09-05,Under observation
+HGI00094,D110,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Ishaan Verma,Other,2010-06-30,16,AB+,None recorded,Low,2026-08-13,Discharged
+HGI00095,D115,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Varun Sharma,Female,2008-06-13,18,O+,Unknown,Low,2026-03-29,Discharged
+HGI00096,D106,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Aditya Sharma,Female,1986-08-20,40,AB-,Shellfish,High,2025-12-08,Discharged
+HGI00097,D114,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Priya Bhat,Male,2009-06-11,17,A-,Dairy,Moderate,2026-02-15,Follow-up required
+HGI00098,D114,Hypertension,Blood pressure monitoring,Amlodipine,Cardiology,Pooja Patil,Other,1986-04-06,40,O-,Shellfish,Low,2026-06-11,Ongoing treatment
+HGI00099,D113,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Vikram Shetty,Other,1982-06-16,44,O-,None recorded,Low,2026-09-30,Follow-up required
+HGI00100,D108,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Rahul Desai,Female,1961-10-03,65,A+,Peanuts,High,2025-10-22,Ongoing treatment
+HGI00101,D109,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Vikram Kulkarni,Female,1999-06-02,27,B-,Pollen,Moderate,2025-01-15,Under observation
+HGI00102,D115,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Sahana Mishra,Other,1963-10-25,63,AB+,Shellfish,Moderate,2026-05-26,Discharged
+HGI00103,D103,Migraine,Neurology review,Paracetamol,Neurology,Ananya Chavan,Female,1990-12-24,35,B+,Pollen,Moderate,2026-07-19,Discharged
+HGI00104,D114,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Sahana Nair,Male,1995-07-21,31,AB+,Unknown,Low,2025-10-01,Discharged
+HGI00105,D106,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Ira Rao,Male,1993-06-14,33,AB-,Peanuts,High,2025-12-20,Ongoing treatment
+HGI00106,D114,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Aarav Pawar,Female,1984-05-11,42,AB-,Unknown,High,2025-08-28,Discharged
+HGI00107,D103,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Anil Bhat,Female,2009-07-17,17,B+,Dairy,Low,2026-10-30,Discharged
+HGI00108,D101,Hypertension,Routine cardiac review,Amlodipine,Cardiology,Sanjay Khan 108,Female,1997-03-09,29,O+,Dust,Low,2026-04-13,Discharged
+HGI00109,D110,Chronic kidney disease,Renal clinic follow-up,Renal care plan,Nephrology,Deepa Saxena,Other,1973-10-11,53,A-,Dairy,High,2025-12-13,Discharged
+HGI00110,D114,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Ishaan Mishra,Other,2006-03-26,20,A-,Peanuts,High,2026-05-15,Follow-up required
+HGI00111,D102,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Rahul Khan,Male,1958-02-09,68,B+,Penicillin,Low,2026-03-21,Under observation
+HGI00112,D106,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Sanjay Rao,Male,1955-01-13,71,B+,Peanuts,High,2025-10-28,Discharged
+HGI00113,D103,Urinary tract infection,Clinical review and follow-up,Antibiotic therapy,Urology,Vikram Mane,Other,1966-02-26,60,O+,Peanuts,Moderate,2025-06-24,Ongoing treatment
+HGI00114,D105,Migraine,Neurology review,Paracetamol,Neurology,Neha Hegde,Male,1991-05-16,35,A+,Unknown,Moderate,2026-10-16,Ongoing treatment
+HGI00115,D110,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Aditya Reddy,Other,1989-08-18,37,O+,Penicillin,Moderate,2025-12-20,Follow-up required
+HGI00116,D102,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Anil Joshi,Male,1984-07-06,42,AB-,Penicillin,High,2026-05-10,Follow-up required
+HGI00117,D105,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Varun Rao,Other,2009-01-19,17,A+,Unknown,Moderate,2026-02-10,Ongoing treatment
+HGI00118,D111,Urinary tract infection,Clinical review and follow-up,Antibiotic therapy,Urology,Shruti Bhat,Other,1981-08-10,45,AB+,Dust,High,2025-08-13,Under observation
+HGI00119,D101,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Aadhya Das,Male,2006-04-17,20,A+,Dairy,High,2026-10-24,Ongoing treatment
+HGI00120,D112,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Meera Iyer,Female,1976-06-23,50,B-,Dust,High,2025-12-01,Follow-up required
+HGI00121,D114,Osteoarthritis,Physiotherapy and mobility assessment,Physiotherapy,Orthopaedics,Shruti Rao,Male,1995-01-07,31,O-,Penicillin,High,2025-10-07,Follow-up required
+HGI00122,D102,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Neha Shetty,Female,1960-05-01,66,O+,Dairy,Low,2026-04-25,Discharged
+HGI00123,D102,Type 2 diabetes,Lifestyle management and follow-up,Metformin,Endocrinology,Kavya Sharma,Male,1973-09-22,53,AB+,Shellfish,High,2026-07-04,Follow-up required
+HGI00124,D108,Hypertension,Blood pressure monitoring,Amlodipine,Cardiology,Arjun Iyer,Other,2010-07-18,16,AB-,Peanuts,High,2025-08-28,Under observation
+HGI00125,D111,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Aishwarya Patil,Female,1991-08-27,35,B+,None recorded,Low,2025-11-06,Follow-up required
+HGI00126,D104,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Vivaan Mehta,Male,1960-06-02,66,O-,Dairy,High,2025-04-10,Discharged
+HGI00127,D111,Urinary tract infection,Clinical review and follow-up,Antibiotic therapy,Urology,Nisha Mehta,Male,1963-11-12,63,O+,Penicillin,Low,2026-03-01,Follow-up required
+HGI00128,D104,Migraine,Neurology review,Paracetamol,Neurology,Varun Sharma 128,Female,1989-10-11,37,AB-,Dairy,Low,2026-04-01,Discharged
+HGI00129,D114,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Aarav Das,Female,1967-01-11,59,B-,None recorded,Low,2025-05-06,Follow-up required
+HGI00130,D104,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Sneha Pawar,Other,1961-04-19,65,B-,Peanuts,Low,2026-08-02,Follow-up required
+HGI00131,D101,Chronic kidney disease,Renal clinic follow-up,Renal care plan,Nephrology,Anil Hegde,Female,1963-03-29,63,B+,Penicillin,Low,2026-09-03,Under observation
+HGI00132,D101,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Priya Pawar,Female,1952-04-24,74,AB-,None recorded,Low,2025-05-15,Follow-up required
+HGI00133,D109,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Varun Desai 133,Other,1961-05-16,65,A-,Unknown,Moderate,2026-03-08,Follow-up required
+HGI00134,D108,Osteoarthritis,Physiotherapy and mobility assessment,Physiotherapy,Orthopaedics,Sneha Verma 134,Other,2003-04-06,23,A+,Penicillin,Moderate,2025-04-22,Under observation
+HGI00135,D107,Type 2 diabetes,Routine diabetes review,Metformin,Endocrinology,Sanjay Jadhav,Female,1992-12-21,33,O-,Unknown,Low,2026-02-16,Under observation
+HGI00136,D102,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Shruti Joshi,Male,2004-07-28,22,AB-,Shellfish,High,2025-06-01,Follow-up required
+HGI00137,D107,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Ishaan Bhat,Other,1995-05-10,31,A-,Peanuts,Moderate,2026-09-12,Discharged
+HGI00138,D106,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Neha Shetty 138,Male,1970-07-02,56,O+,Pollen,Moderate,2026-02-28,Discharged
+HGI00139,D106,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Meera Jadhav,Other,2009-09-02,17,O-,Pollen,Low,2025-09-19,Under observation
+HGI00140,D112,Hypertension,Routine cardiac review,Amlodipine,Cardiology,Diya Verma 140,Male,1988-09-29,38,B+,None recorded,High,2025-04-09,Follow-up required
+HGI00141,D106,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Vikram Naik,Other,1960-12-19,65,A+,Penicillin,High,2026-02-25,Follow-up required
+HGI00142,D109,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Anil Mane,Female,1959-04-18,67,O-,Peanuts,Low,2026-08-15,Follow-up required
+HGI00143,D102,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Aditya Mishra 143,Other,1999-11-27,26,B-,Shellfish,High,2026-01-12,Under observation
+HGI00144,D101,Urinary tract infection,Clinical review and follow-up,Antibiotic therapy,Urology,Kavya Kulkarni,Male,2009-01-06,17,AB+,Dairy,Moderate,2025-10-01,Under observation
+HGI00145,D111,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Karan Nair,Female,1962-11-08,64,B+,None recorded,Low,2026-08-03,Ongoing treatment
+HGI00146,D106,Hypothyroidism,Thyroid function monitoring,Levothyroxine,Endocrinology,Varun Joshi 146,Male,1987-09-01,39,AB+,Dairy,High,2026-04-10,Under observation
+HGI00147,D103,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Vivaan Nair,Other,1954-09-20,72,A-,Penicillin,Moderate,2025-06-09,Discharged
+HGI00148,D107,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Pooja Kulkarni,Female,2004-06-18,22,A-,Dairy,Moderate,2026-03-29,Under observation
+HGI00149,D108,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Priya Nair,Female,2010-11-05,16,B-,Shellfish,High,2026-08-31,Under observation
+HGI00150,D104,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Karan Khan,Male,1968-05-04,58,AB+,Dairy,Low,2025-11-05,Under observation
+HGI00151,D103,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Deepa Chavan,Other,1988-08-20,38,B-,Dairy,Low,2025-06-29,Discharged
+HGI00152,D101,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Aishwarya Sharma,Female,1953-10-18,73,AB-,Shellfish,High,2026-03-23,Discharged
+HGI00153,D105,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Ishaan Nair 153,Male,2007-06-07,19,A+,Dairy,Low,2026-03-04,Discharged
+HGI00154,D107,Coronary artery disease,Cardiac monitoring and lifestyle review,Cardiac care plan,Cardiology,Neha Shetty 154,Female,1982-06-19,44,O+,Shellfish,High,2025-04-01,Under observation
+HGI00155,D104,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Shruti Das,Female,1977-11-02,49,A-,Pollen,High,2025-12-14,Ongoing treatment
+HGI00156,D112,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Aishwarya Rao,Female,1981-05-06,45,A-,Dust,Moderate,2025-12-26,Ongoing treatment
+HGI00157,D113,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Rohan Chavan,Female,2004-01-17,22,O-,Unknown,High,2025-06-06,Discharged
+HGI00158,D111,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Naveen Joshi,Other,2000-08-23,26,AB-,Dust,Moderate,2026-10-21,Under observation
+HGI00159,D105,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Kavya Gowda 159,Other,1989-09-03,37,A+,Dairy,High,2026-10-09,Under observation
+HGI00160,D101,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Meera Mishra,Male,1991-06-05,35,AB+,Pollen,High,2026-04-08,Under observation
+HGI00161,D107,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Meera Patil,Other,2003-04-19,23,A+,Unknown,High,2026-06-04,Ongoing treatment
+HGI00162,D109,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Kavya Hegde,Female,2004-04-11,22,O-,Pollen,Moderate,2026-05-03,Under observation
+HGI00163,D101,Osteoarthritis,Physiotherapy and mobility assessment,Physiotherapy,Orthopaedics,Rohan Mehta,Other,2007-12-20,18,O-,Unknown,High,2025-06-26,Ongoing treatment
+HGI00164,D107,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Rohan Gowda,Male,1983-06-14,43,A+,Dairy,Low,2025-10-17,Follow-up required
+HGI00165,D105,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Priya Khan,Other,2000-01-22,26,B+,Dairy,Low,2026-01-31,Ongoing treatment
+HGI00166,D111,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Sahana Reddy,Female,1981-05-20,45,A-,Penicillin,High,2025-11-14,Discharged
+HGI00167,D111,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Aadhya Verma 167,Other,1979-06-21,47,O+,Dairy,Low,2025-05-11,Follow-up required
+HGI00168,D106,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Rohan Pawar,Female,1966-03-04,60,B-,Dust,Low,2025-08-08,Under observation
+HGI00169,D113,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Neha Khan 169,Other,1959-01-28,67,AB-,Dust,High,2026-06-04,Discharged
+HGI00170,D114,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Priya Desai,Other,1964-07-22,62,O-,None recorded,Moderate,2025-07-05,Follow-up required
+HGI00171,D110,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Neha Das 171,Other,1971-04-24,55,O-,Peanuts,High,2026-03-31,Ongoing treatment
+HGI00172,D106,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Shruti Gowda,Male,1992-01-29,34,AB+,Shellfish,High,2025-07-18,Discharged
+HGI00173,D103,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Pranav Desai,Female,1967-12-01,58,O-,Dairy,High,2026-09-12,Under observation
+HGI00174,D105,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Naveen Shetty,Female,1996-04-14,30,AB+,Unknown,High,2025-05-08,Ongoing treatment
+HGI00175,D115,Coronary artery disease,Cardiac monitoring and lifestyle review,Cardiac care plan,Cardiology,Rahul Sharma,Male,1989-04-01,37,AB-,None recorded,Moderate,2025-04-04,Under observation
+HGI00176,D104,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Aditya Verma,Female,1995-01-14,31,AB-,Peanuts,Low,2026-01-18,Follow-up required
+HGI00177,D106,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Nisha Pawar,Female,1958-11-21,68,A+,Penicillin,Moderate,2026-10-28,Ongoing treatment
+HGI00178,D110,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Meera Mishra 178,Female,1992-02-01,34,A+,Penicillin,Low,2026-04-05,Ongoing treatment
+HGI00179,D107,Osteoarthritis,Physiotherapy and mobility assessment,Physiotherapy,Orthopaedics,Shruti Chavan,Male,2004-08-16,22,B-,Penicillin,Low,2026-06-25,Under observation
+HGI00180,D113,Migraine,Neurology review,Paracetamol,Neurology,Rohan Sharma,Female,1987-08-31,39,A-,Unknown,High,2026-10-17,Under observation
+HGI00181,D104,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Ira Joshi,Male,1996-03-27,30,O+,None recorded,High,2026-08-12,Follow-up required
+HGI00182,D103,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Ira Mishra,Other,2001-03-13,25,AB-,Pollen,High,2026-03-03,Under observation
+HGI00183,D111,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Anil Bhat 183,Male,1992-03-06,34,AB+,None recorded,Moderate,2025-02-14,Under observation
+HGI00184,D102,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Shruti Mishra,Female,1971-08-20,55,A+,Dairy,High,2026-10-06,Follow-up required
+HGI00185,D114,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Karan Desai,Other,2007-09-02,19,O-,Dust,Low,2025-06-29,Under observation
+HGI00186,D105,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Vikram Mane 186,Female,1991-01-23,35,B-,None recorded,Moderate,2025-02-07,Follow-up required
+HGI00187,D108,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Ananya Mishra 187,Female,1985-09-23,41,B-,Penicillin,Moderate,2026-07-11,Under observation
+HGI00188,D105,Coronary artery disease,Cardiac monitoring and lifestyle review,Cardiac care plan,Cardiology,Sahana Bhat 188,Male,2008-10-30,18,O+,Shellfish,High,2025-12-06,Discharged
+HGI00189,D103,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Manoj Shetty,Other,1984-09-08,42,O-,Dairy,High,2025-12-14,Follow-up required
+HGI00190,D102,Chronic kidney disease,Renal clinic follow-up,Renal care plan,Nephrology,Sanjay Hegde 190,Other,1957-05-31,69,B+,Penicillin,Moderate,2026-03-11,Under observation
+HGI00191,D105,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Sanjay Gowda,Other,1979-06-03,47,O+,Dust,High,2025-10-30,Discharged
+HGI00192,D112,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Anil Mishra,Other,1990-02-11,36,O+,Penicillin,High,2025-02-13,Under observation
+HGI00193,D107,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Ishaan Desai,Other,2010-03-20,16,B+,None recorded,Low,2026-10-15,Discharged
+HGI00194,D104,Type 2 diabetes,Routine diabetes review,Metformin,Endocrinology,Shruti Gowda 194,Male,1961-04-29,65,AB-,Shellfish,High,2025-03-10,Under observation
+HGI00195,D106,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Arjun Reddy,Male,1963-10-07,63,A-,Dust,High,2026-04-06,Follow-up required
+HGI00196,D105,Hypothyroidism,Thyroid function monitoring,Levothyroxine,Endocrinology,Rohan Desai,Female,1978-03-16,48,A+,Dust,Moderate,2026-10-28,Discharged
+HGI00197,D105,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Anil Kulkarni,Other,2000-05-22,26,O-,Peanuts,High,2025-05-01,Follow-up required
+HGI00198,D102,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Sahana Mehta,Female,1994-01-25,32,O-,Dust,High,2025-07-24,Discharged
+HGI00199,D112,Hypertension,Blood pressure monitoring,Amlodipine,Cardiology,Manoj Joshi,Other,1978-09-03,48,AB+,Penicillin,Low,2025-12-22,Ongoing treatment
+HGI00200,D104,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Nisha Nair,Female,1982-06-07,44,B+,Peanuts,Moderate,2026-06-05,Under observation
+HGI00201,D106,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Arjun Das,Other,1999-09-15,27,B+,Pollen,Low,2026-08-10,Follow-up required
+HGI00202,D107,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Diya Gowda,Other,1992-12-10,33,A-,Dust,Moderate,2026-06-23,Under observation
+HGI00203,D106,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Sanjay Patil,Other,1991-10-17,35,B+,Dust,Moderate,2026-06-14,Under observation
+HGI00204,D103,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Aadhya Pawar,Female,1961-02-20,65,B+,Dairy,High,2026-06-15,Ongoing treatment
+HGI00205,D114,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Rohan Gowda 205,Male,1996-07-21,30,B-,Penicillin,Low,2025-10-18,Follow-up required
+HGI00206,D109,Urinary tract infection,Clinical review and follow-up,Antibiotic therapy,Urology,Ananya Patil,Other,1997-11-11,29,B+,Dust,High,2025-04-06,Follow-up required
+HGI00207,D114,Coronary artery disease,Cardiac monitoring and lifestyle review,Cardiac care plan,Cardiology,Aarav Reddy,Female,2000-07-25,26,A+,Penicillin,High,2025-02-12,Ongoing treatment
+HGI00208,D110,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Naveen Gowda,Male,2001-04-30,25,AB+,Penicillin,Moderate,2026-03-03,Ongoing treatment
+HGI00209,D108,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Meera Sharma,Other,1986-06-07,40,A+,Dust,Moderate,2025-11-01,Discharged
+HGI00210,D106,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Vivaan Desai,Male,1991-09-01,35,AB-,Dairy,Moderate,2025-07-28,Ongoing treatment
+HGI00211,D109,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Rahul Sharma 211,Male,1983-03-30,43,B-,Unknown,Low,2026-06-12,Follow-up required
+HGI00212,D102,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Aadhya Desai 212,Male,1972-03-29,54,O+,Shellfish,Low,2025-05-25,Ongoing treatment
+HGI00213,D112,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Arjun Chavan,Female,1979-05-18,47,B+,Unknown,High,2026-08-15,Discharged
+HGI00214,D101,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Pooja Bhat,Male,1977-09-06,49,O-,Peanuts,Low,2026-05-25,Follow-up required
+HGI00215,D108,Type 2 diabetes,Routine diabetes review,Metformin,Endocrinology,Varun Mehta,Other,1954-07-15,72,O-,Penicillin,High,2025-10-16,Under observation
+HGI00216,D103,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Diya Verma 216,Other,1959-08-24,67,AB-,Shellfish,Moderate,2026-03-18,Under observation
+HGI00217,D109,Hypothyroidism,Thyroid function monitoring,Levothyroxine,Endocrinology,Vikram Nair,Male,1954-08-04,72,AB+,Pollen,Moderate,2026-08-07,Discharged
+HGI00218,D114,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Nisha Mane 218,Female,1999-05-01,27,A-,Shellfish,Moderate,2025-10-14,Follow-up required
+HGI00219,D104,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Vikram Kulkarni 219,Other,1982-10-20,44,A+,None recorded,Low,2025-05-28,Ongoing treatment
+HGI00220,D109,Dermatitis,Dermatology review,Topical treatment,Dermatology,Varun Iyer,Female,1979-11-18,47,B+,Dairy,High,2026-05-01,Follow-up required
+HGI00221,D112,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Diya Jadhav,Other,1985-04-03,41,AB-,Unknown,High,2026-09-24,Follow-up required
+HGI00222,D106,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Karan Jadhav,Male,1951-06-30,75,AB+,None recorded,High,2026-01-13,Discharged
+HGI00223,D110,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Priya Reddy 223,Other,2008-10-25,18,A+,Unknown,Low,2026-08-16,Discharged
+HGI00224,D110,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Anil Desai,Female,1971-09-24,55,A+,Unknown,Moderate,2025-02-02,Discharged
+HGI00225,D107,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Anil Mehta,Other,1987-01-18,39,A+,Dust,High,2025-07-28,Ongoing treatment
+HGI00226,D109,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Naveen Das,Male,1979-03-01,47,B+,Unknown,High,2026-05-05,Follow-up required
+HGI00227,D113,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Anil Gowda,Other,1981-10-14,45,O-,Peanuts,Low,2026-10-21,Follow-up required
+HGI00228,D105,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Kavya Hegde 228,Other,1976-10-12,50,B-,Unknown,Moderate,2025-08-19,Discharged
+HGI00229,D105,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Pranav Mehta,Other,2000-04-14,26,O+,Shellfish,Moderate,2025-10-08,Ongoing treatment
+HGI00230,D112,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Vivaan Saxena,Male,1953-10-10,73,O-,Penicillin,High,2025-10-22,Discharged
+HGI00231,D105,Migraine,Neurology review,Paracetamol,Neurology,Deepa Reddy,Female,1968-02-17,58,A-,Peanuts,Low,2026-07-06,Under observation
+HGI00232,D111,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Aishwarya Sharma 232,Female,1997-08-23,29,A-,Shellfish,Moderate,2025-08-20,Discharged
+HGI00233,D109,Hypertension,Blood pressure monitoring,Amlodipine,Cardiology,Aadhya Mane,Male,1962-05-02,64,O-,Unknown,High,2025-01-06,Ongoing treatment
+HGI00234,D105,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Diya Hegde,Female,1975-10-09,51,B-,None recorded,Low,2025-11-25,Discharged
+HGI00235,D114,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Manoj Desai,Male,1965-10-09,61,B+,Penicillin,Low,2025-02-07,Under observation
+HGI00236,D102,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Aadhya Reddy,Male,2000-12-14,25,O-,Unknown,Low,2026-09-10,Discharged
+HGI00237,D106,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Diya Bhat,Other,1967-04-20,59,O-,Penicillin,High,2025-04-26,Ongoing treatment
+HGI00238,D110,Type 2 diabetes,Routine diabetes review,Metformin,Endocrinology,Aishwarya Sharma 238,Female,1980-03-30,46,B+,Shellfish,Moderate,2025-10-30,Follow-up required
+HGI00239,D103,Hypertension,Blood pressure monitoring,Amlodipine,Cardiology,Pooja Pawar,Male,1985-12-17,40,AB-,Peanuts,Low,2025-04-08,Follow-up required
+HGI00240,D113,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Karan Mishra,Male,1971-02-17,55,AB+,None recorded,Moderate,2026-04-03,Follow-up required
+HGI00241,D111,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Vivaan Saxena 241,Male,1971-03-15,55,AB+,Dust,Moderate,2025-03-05,Follow-up required
+HGI00242,D115,Dermatitis,Dermatology review,Topical treatment,Dermatology,Arjun Joshi,Male,1960-07-14,66,B-,Peanuts,Low,2026-10-17,Discharged
+HGI00243,D106,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Vikram Desai,Other,1990-10-26,36,O-,Peanuts,Low,2026-09-13,Under observation
+HGI00244,D112,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Arjun Kulkarni,Female,1990-01-30,36,A-,None recorded,High,2026-06-25,Ongoing treatment
+HGI00245,D103,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Ishaan Das,Other,1998-02-23,28,O-,Pollen,High,2025-06-03,Ongoing treatment
+HGI00246,D102,Dermatitis,Dermatology review,Topical treatment,Dermatology,Ira Jadhav,Female,2002-04-26,24,O-,Dust,High,2026-05-16,Discharged
+HGI00247,D109,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Nisha Nair 247,Other,2000-08-04,26,AB+,None recorded,Moderate,2025-03-01,Follow-up required
+HGI00248,D110,Coronary artery disease,Cardiac monitoring and lifestyle review,Cardiac care plan,Cardiology,Aadhya Sharma,Female,1950-04-09,76,O+,Dairy,High,2025-08-12,Under observation
+HGI00249,D115,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Meera Bhat 249,Female,1955-05-29,71,AB+,Shellfish,Low,2025-03-12,Ongoing treatment
+HGI00250,D107,Chronic kidney disease,Renal clinic follow-up,Renal care plan,Nephrology,Ishaan Mehta,Male,2007-07-22,19,O-,Shellfish,Moderate,2026-10-24,Under observation
+HGI00251,D103,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Meera Iyer 251,Female,2009-05-16,17,B+,Shellfish,High,2026-07-07,Ongoing treatment
+HGI00252,D113,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Kavya Naik,Male,1969-12-24,56,O-,Shellfish,High,2025-01-04,Discharged
+HGI00253,D108,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Sahana Reddy 253,Female,1970-08-09,56,AB+,Peanuts,High,2025-09-11,Under observation
+HGI00254,D110,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Anil Naik,Female,2009-03-25,17,B-,Pollen,Low,2026-03-06,Under observation
+HGI00255,D104,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Sahana Rao 255,Male,2003-08-19,23,O-,Peanuts,High,2025-02-19,Ongoing treatment
+HGI00256,D109,Chronic kidney disease,Renal clinic follow-up,Renal care plan,Nephrology,Rohan Mishra,Female,1955-01-24,71,AB-,Dairy,Low,2025-05-24,Follow-up required
+HGI00257,D104,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Aarav Chavan,Male,1962-11-08,64,AB+,None recorded,High,2026-06-18,Ongoing treatment
+HGI00258,D109,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Deepa Mishra,Female,2010-11-23,15,AB-,Shellfish,High,2026-03-14,Follow-up required
+HGI00259,D103,Dermatitis,Dermatology review,Topical treatment,Dermatology,Anil Mishra 259,Male,1987-05-09,39,B+,Unknown,Low,2026-02-23,Ongoing treatment
+HGI00260,D115,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Kavya Gowda 260,Other,1962-12-14,63,O+,Shellfish,High,2026-04-20,Ongoing treatment
+HGI00261,D104,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Shruti Rao 261,Other,1971-10-15,55,A-,Unknown,Moderate,2025-09-19,Under observation
+HGI00262,D105,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Rahul Sharma 262,Other,1967-02-02,59,A+,Pollen,Low,2025-02-22,Ongoing treatment
+HGI00263,D105,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Aarav Gowda,Female,1968-09-27,58,B-,Pollen,High,2025-12-07,Discharged
+HGI00264,D112,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Pooja Khan 264,Male,1971-10-07,55,B-,Dairy,Moderate,2026-09-11,Discharged
+HGI00265,D106,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Meera Gowda,Male,1997-11-16,28,AB-,Unknown,Moderate,2026-10-27,Under observation
+HGI00266,D115,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Diya Rao,Male,1992-02-14,34,AB-,Shellfish,Low,2025-11-24,Ongoing treatment
+HGI00267,D105,Dermatitis,Dermatology review,Topical treatment,Dermatology,Nisha Bhat,Male,1963-02-03,63,B+,Peanuts,Moderate,2025-01-17,Ongoing treatment
+HGI00268,D108,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Aditya Joshi,Male,2001-02-12,25,O-,Unknown,Moderate,2025-09-09,Ongoing treatment
+HGI00269,D103,Dermatitis,Dermatology review,Topical treatment,Dermatology,Pooja Kulkarni 269,Female,1981-08-06,45,A+,None recorded,Low,2025-06-23,Under observation
+HGI00270,D103,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Nisha Das,Female,1950-07-29,76,B+,None recorded,Low,2026-02-27,Discharged
+HGI00271,D111,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Pranav Gowda,Other,1955-06-04,71,O-,None recorded,Low,2026-09-25,Discharged
+HGI00272,D112,Type 2 diabetes,Lifestyle management and follow-up,Metformin,Endocrinology,Diya Nair,Other,1951-07-03,75,AB+,None recorded,High,2026-06-27,Discharged
+HGI00273,D115,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Neha Saxena,Other,1966-01-31,60,B+,Peanuts,Low,2025-04-20,Follow-up required
+HGI00274,D113,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Diya Kulkarni,Female,1981-10-19,45,AB-,Shellfish,Moderate,2025-10-01,Ongoing treatment
+HGI00275,D111,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Anil Sharma,Other,1970-04-06,56,A+,Pollen,Moderate,2025-11-04,Discharged
+HGI00276,D101,Hypothyroidism,Thyroid function monitoring,Levothyroxine,Endocrinology,Nisha Naik,Other,1999-08-02,27,B+,Pollen,Moderate,2026-05-03,Discharged
+HGI00277,D114,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Sneha Kulkarni,Other,1979-09-21,47,A+,Peanuts,Low,2026-08-03,Discharged
+HGI00278,D111,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Rahul Chavan,Other,1954-03-06,72,A+,Dust,Moderate,2025-03-18,Under observation
+HGI00279,D113,Migraine,Neurology review,Paracetamol,Neurology,Neha Rao,Female,2002-08-31,24,AB+,Dust,High,2025-05-28,Ongoing treatment
+HGI00280,D106,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Varun Saxena,Other,1984-11-29,41,B+,Pollen,High,2026-07-08,Follow-up required
+HGI00281,D104,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Aishwarya Iyer,Male,1958-10-06,68,O+,Dairy,Low,2026-03-24,Follow-up required
+HGI00282,D104,Chronic kidney disease,Renal clinic follow-up,Renal care plan,Nephrology,Deepa Mehta,Other,1990-06-03,36,O+,Shellfish,Low,2026-05-18,Discharged
+HGI00283,D113,Hypertension,Blood pressure monitoring,Amlodipine,Cardiology,Shruti Naik,Other,2005-07-01,21,A-,Pollen,Moderate,2025-10-30,Ongoing treatment
+HGI00284,D112,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Pooja Gowda,Male,2006-11-14,19,AB-,Pollen,Low,2025-06-07,Under observation
+HGI00285,D113,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Diya Shetty 285,Female,1989-11-25,36,B+,Pollen,Low,2026-01-04,Discharged
+HGI00286,D109,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Ira Mehta 286,Female,1999-12-21,26,A+,Pollen,Moderate,2026-07-23,Under observation
+HGI00287,D114,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Priya Nair 287,Female,2003-08-27,23,AB+,Shellfish,Moderate,2025-11-29,Under observation
+HGI00288,D110,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Priya Mishra,Other,2000-03-13,26,O+,Dust,Low,2025-09-06,Follow-up required
+HGI00289,D103,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Shruti Khan,Female,1974-01-30,52,O+,Penicillin,Moderate,2026-05-20,Follow-up required
+HGI00290,D105,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Aishwarya Chavan 290,Other,1956-11-25,69,O-,Peanuts,Moderate,2026-01-05,Under observation
+HGI00291,D107,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Sanjay Hegde 291,Other,1977-05-02,49,O+,Dairy,Moderate,2025-01-07,Follow-up required
+HGI00292,D103,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Karan Joshi,Male,2008-05-29,18,B-,Unknown,Moderate,2026-09-01,Ongoing treatment
+HGI00293,D112,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Nisha Reddy,Other,1978-08-19,48,B-,Dairy,Moderate,2025-10-26,Follow-up required
+HGI00294,D102,Coronary artery disease,Cardiac monitoring and lifestyle review,Cardiac care plan,Cardiology,Ishaan Khan,Other,1985-04-02,41,B+,None recorded,High,2026-01-09,Discharged
+HGI00295,D113,Dermatitis,Dermatology review,Topical treatment,Dermatology,Aishwarya Sharma 295,Other,1968-10-22,58,A-,Shellfish,High,2026-03-25,Discharged
+HGI00296,D104,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Ira Das,Other,2006-10-27,20,B+,Shellfish,Moderate,2025-11-07,Under observation
+HGI00297,D110,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Deepa Reddy 297,Other,2003-08-24,23,O+,None recorded,Moderate,2026-05-06,Under observation
+HGI00298,D103,Hypertension,Routine cardiac review,Amlodipine,Cardiology,Shruti Kulkarni,Other,1972-04-09,54,A+,Shellfish,Moderate,2025-12-30,Discharged
+HGI00299,D105,Hypertension,Blood pressure monitoring,Amlodipine,Cardiology,Nisha Joshi,Other,1950-12-12,75,B-,Unknown,Moderate,2025-04-11,Discharged
+HGI00300,D112,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Aditya Hegde,Male,2010-12-19,15,A+,Unknown,Low,2026-08-26,Follow-up required
+HGI00301,D114,Hypothyroidism,Thyroid function monitoring,Levothyroxine,Endocrinology,Ira Mishra 301,Male,1957-09-14,69,AB+,Dairy,Moderate,2025-04-29,Ongoing treatment
+HGI00302,D108,Osteoarthritis,Physiotherapy and mobility assessment,Physiotherapy,Orthopaedics,Manoj Gowda,Male,1993-04-29,33,O-,Dairy,Low,2025-12-23,Follow-up required
+HGI00303,D114,Type 2 diabetes,Lifestyle management and follow-up,Metformin,Endocrinology,Ishaan Mane,Other,1960-04-29,66,A-,Dust,High,2025-01-24,Ongoing treatment
+HGI00304,D103,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Manoj Desai 304,Other,1965-08-26,61,O+,Unknown,Low,2026-07-20,Discharged
+HGI00305,D111,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Aishwarya Sharma 305,Male,1966-07-20,60,A+,Peanuts,Moderate,2025-07-10,Discharged
+HGI00306,D104,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Pooja Shetty,Other,1950-05-26,76,A-,Pollen,High,2025-08-08,Ongoing treatment
+HGI00307,D108,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Naveen Mane,Male,1979-03-31,47,O-,Dairy,High,2025-07-21,Discharged
+HGI00308,D102,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Sanjay Hegde 308,Male,1985-03-20,41,O-,Dust,High,2026-08-25,Follow-up required
+HGI00309,D102,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Sanjay Kulkarni,Male,2005-02-16,21,A-,Peanuts,Moderate,2026-08-28,Under observation
+HGI00310,D109,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Kavya Iyer,Male,1983-06-29,43,B+,Shellfish,Moderate,2025-05-25,Ongoing treatment
+HGI00311,D112,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Pooja Das,Other,2007-01-06,19,B+,Unknown,Moderate,2026-07-05,Ongoing treatment
+HGI00312,D110,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Shruti Nair 312,Male,1978-03-23,48,A+,Unknown,Low,2026-04-07,Ongoing treatment
+HGI00313,D109,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Anil Joshi 313,Male,1984-06-12,42,O-,Shellfish,High,2026-07-30,Discharged
+HGI00314,D110,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Neha Desai,Female,1965-01-02,61,AB+,None recorded,Moderate,2025-03-26,Ongoing treatment
+HGI00315,D113,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Aditya Rao,Other,1975-11-25,50,O-,Pollen,High,2025-06-22,Under observation
+HGI00316,D109,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Manoj Iyer,Other,1998-09-22,28,O-,Peanuts,Moderate,2026-01-11,Under observation
+HGI00317,D105,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Diya Mishra,Male,2008-08-23,18,AB+,Dairy,Low,2025-09-11,Discharged
+HGI00318,D104,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Ananya Hegde,Other,1960-07-13,66,O+,Dust,High,2025-08-31,Ongoing treatment
+HGI00319,D113,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Vivaan Saxena 319,Other,1968-07-15,58,AB-,Penicillin,High,2025-07-31,Ongoing treatment
+HGI00320,D110,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Sanjay Chavan,Other,1976-04-03,50,A-,Dust,Moderate,2025-10-24,Under observation
+HGI00321,D112,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Shruti Shetty,Female,2008-11-04,18,B+,Dairy,Low,2025-05-10,Discharged
+HGI00322,D111,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Rohan Hegde,Other,1962-10-03,64,O+,Shellfish,Moderate,2026-08-15,Under observation
+HGI00323,D109,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Aadhya Mishra 323,Other,1958-05-09,68,AB-,Unknown,Moderate,2026-02-17,Follow-up required
+HGI00324,D112,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Aadhya Mehta,Other,1950-03-23,76,AB-,Pollen,High,2025-04-06,Discharged
+HGI00325,D108,Migraine,Neurology review,Paracetamol,Neurology,Ishaan Iyer,Male,1988-07-18,38,AB+,Dairy,High,2025-08-05,Ongoing treatment
+HGI00326,D115,Urinary tract infection,Clinical review and follow-up,Antibiotic therapy,Urology,Karan Saxena 326,Female,1993-07-17,33,A-,Unknown,Low,2025-12-18,Under observation
+HGI00327,D108,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Nisha Sharma,Male,1964-03-04,62,B-,Dust,High,2026-03-28,Follow-up required
+HGI00328,D111,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Naveen Jadhav,Male,1974-08-02,52,A-,Dairy,High,2025-04-06,Ongoing treatment
+HGI00329,D105,Type 2 diabetes,Routine diabetes review,Metformin,Endocrinology,Nisha Khan,Other,1985-07-23,41,B-,Shellfish,High,2026-10-03,Under observation
+HGI00330,D104,Dermatitis,Dermatology review,Topical treatment,Dermatology,Meera Mehta,Female,1958-07-16,68,B+,Peanuts,High,2025-01-02,Discharged
+HGI00331,D114,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Shruti Mishra 331,Male,1950-09-22,76,B+,Unknown,Low,2025-12-18,Ongoing treatment
+HGI00332,D102,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Rohan Saxena,Male,1958-01-06,68,AB+,Dust,Moderate,2025-04-15,Ongoing treatment
+HGI00333,D102,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Neha Sharma,Other,2010-10-01,16,B+,Unknown,Moderate,2025-05-27,Ongoing treatment
+HGI00334,D110,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Rohan Pawar 334,Female,1963-08-01,63,A-,Pollen,Low,2026-02-26,Under observation
+HGI00335,D107,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Pooja Rao,Female,1984-06-14,42,B-,Penicillin,High,2025-12-26,Under observation
+HGI00336,D110,Migraine,Neurology review,Paracetamol,Neurology,Rohan Sharma 336,Other,1999-08-25,27,A+,Penicillin,Low,2026-09-08,Ongoing treatment
+HGI00337,D111,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Aishwarya Desai,Female,1985-02-22,41,O-,Shellfish,Low,2025-10-30,Ongoing treatment
+HGI00338,D102,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Neha Chavan,Male,2007-03-31,19,AB-,Dust,Moderate,2026-09-01,Discharged
+HGI00339,D113,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Aishwarya Mane,Female,1999-01-07,27,A+,Pollen,Low,2025-06-26,Follow-up required
+HGI00340,D113,Migraine,Neurology review,Paracetamol,Neurology,Nisha Sharma 340,Other,1953-07-29,73,AB+,Shellfish,Moderate,2025-03-03,Discharged
+HGI00341,D109,Hypertension,Routine cardiac review,Amlodipine,Cardiology,Pranav Mehta 341,Female,2007-06-20,19,AB+,Pollen,Moderate,2026-07-04,Under observation
+HGI00342,D109,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Aditya Mehta,Male,1968-03-25,58,A-,Penicillin,High,2025-06-09,Discharged
+HGI00343,D104,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Aadhya Shetty,Male,1971-05-30,55,A-,Unknown,High,2025-03-01,Under observation
+HGI00344,D102,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Pooja Rao 344,Other,2009-10-04,17,B+,None recorded,Low,2025-06-29,Discharged
+HGI00345,D113,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Vikram Jadhav,Female,1996-12-02,29,AB-,Dust,High,2026-06-14,Follow-up required
+HGI00346,D106,Dermatitis,Dermatology review,Topical treatment,Dermatology,Rahul Rao,Male,1960-08-04,66,A-,Penicillin,High,2025-01-31,Under observation
+HGI00347,D106,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Arjun Pawar 347,Male,1990-11-02,36,B+,Dairy,Low,2026-06-08,Follow-up required
+HGI00348,D111,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Sneha Desai,Female,1959-03-26,67,A+,None recorded,Low,2026-08-11,Ongoing treatment
+HGI00349,D107,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Naveen Saxena,Female,1992-04-28,34,A+,Shellfish,Low,2026-01-08,Follow-up required
+HGI00350,D105,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Aditya Iyer 350,Other,1987-05-06,39,AB-,Pollen,High,2025-11-24,Under observation
+HGI00351,D101,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Ananya Jadhav,Female,1970-01-09,56,O-,Penicillin,Moderate,2026-06-13,Follow-up required
+HGI00352,D101,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Aadhya Nair,Female,1999-08-15,27,AB+,Penicillin,High,2026-04-13,Ongoing treatment
+HGI00353,D108,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Arjun Mehta,Other,1983-01-15,43,B-,Dust,Low,2026-08-29,Discharged
+HGI00354,D106,Type 2 diabetes,Routine diabetes review,Metformin,Endocrinology,Sneha Khan,Other,1970-11-26,55,A+,Dairy,Low,2026-07-09,Discharged
+HGI00355,D104,Coronary artery disease,Cardiac monitoring and lifestyle review,Cardiac care plan,Cardiology,Arjun Mishra,Male,1977-08-03,49,O-,None recorded,Low,2025-04-17,Follow-up required
+HGI00356,D115,Hypertension,Routine cardiac review,Amlodipine,Cardiology,Neha Naik,Male,1953-12-09,72,AB-,Unknown,High,2025-08-26,Under observation
+HGI00357,D103,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Pranav Mehta 357,Female,1958-07-29,68,A+,Shellfish,High,2026-06-02,Ongoing treatment
+HGI00358,D114,Migraine,Neurology review,Paracetamol,Neurology,Anil Verma,Male,1976-03-02,50,AB-,Dairy,Moderate,2025-09-25,Follow-up required
+HGI00359,D103,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Varun Bhat,Female,1956-09-13,70,A-,Dust,Moderate,2025-07-27,Discharged
+HGI00360,D109,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Ira Patil,Female,1986-06-21,40,O-,Penicillin,Moderate,2025-05-04,Follow-up required
+HGI00361,D103,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Aditya Patil,Other,1960-10-04,66,A+,Peanuts,Moderate,2025-04-03,Ongoing treatment
+HGI00362,D107,Hypertension,Routine cardiac review,Amlodipine,Cardiology,Shruti Khan 362,Female,1972-04-08,54,AB+,Penicillin,Low,2025-12-31,Under observation
+HGI00363,D112,Hypothyroidism,Thyroid function monitoring,Levothyroxine,Endocrinology,Sahana Hegde,Female,1990-07-27,36,O-,Pollen,Low,2026-07-24,Under observation
+HGI00364,D103,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Ananya Chavan 364,Male,1955-07-14,71,AB-,Pollen,High,2025-08-16,Follow-up required
+HGI00365,D102,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Rahul Joshi,Other,1956-09-23,70,O-,Dust,Low,2025-01-23,Follow-up required
+HGI00366,D101,Hypertension,Blood pressure monitoring,Amlodipine,Cardiology,Diya Reddy,Other,1953-10-31,73,O+,Shellfish,Moderate,2026-04-18,Under observation
+HGI00367,D106,Hypothyroidism,Thyroid function monitoring,Levothyroxine,Endocrinology,Neha Mishra,Female,1988-04-11,38,AB+,Penicillin,Moderate,2025-06-26,Ongoing treatment
+HGI00368,D110,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Diya Pawar,Other,2005-02-04,21,AB+,Unknown,Moderate,2026-09-27,Discharged
+HGI00369,D107,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Varun Saxena 369,Male,1957-11-14,69,B-,Peanuts,High,2025-10-14,Under observation
+HGI00370,D109,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Anil Khan,Male,1982-03-21,44,AB-,Shellfish,Moderate,2026-05-07,Ongoing treatment
+HGI00371,D104,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Kavya Pawar,Male,1978-08-10,48,A+,Unknown,High,2026-09-04,Follow-up required
+HGI00372,D103,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Rohan Shetty,Female,2002-05-24,24,B-,Penicillin,High,2025-08-27,Under observation
+HGI00373,D114,Chronic kidney disease,Renal clinic follow-up,Renal care plan,Nephrology,Shruti Verma,Male,1969-09-07,57,B+,Dust,Low,2026-08-13,Follow-up required
+HGI00374,D101,Chronic kidney disease,Renal clinic follow-up,Renal care plan,Nephrology,Rahul Mane,Other,1982-03-10,44,B+,Peanuts,Moderate,2026-08-29,Follow-up required
+HGI00375,D102,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Varun Mehta 375,Female,1993-12-31,32,B-,None recorded,High,2025-02-08,Discharged
+HGI00376,D104,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Sahana Mehta 376,Male,1979-10-06,47,B+,Dairy,Low,2026-09-21,Under observation
+HGI00377,D113,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Meera Bhat 377,Other,2002-08-18,24,AB-,Pollen,Moderate,2025-05-26,Discharged
+HGI00378,D105,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Kavya Shetty,Female,1959-01-24,67,B+,Shellfish,High,2025-12-11,Discharged
+HGI00379,D112,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Ishaan Verma 379,Female,1978-06-19,48,B+,Shellfish,Moderate,2025-06-28,Follow-up required
+HGI00380,D112,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Manoj Bhat,Other,1965-12-11,60,A+,Dust,High,2025-01-02,Follow-up required
+HGI00381,D111,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Anil Saxena,Male,2004-11-06,22,B+,Dairy,High,2025-08-15,Under observation
+HGI00382,D103,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Ishaan Reddy,Other,1981-02-11,45,AB-,Unknown,Low,2025-11-24,Follow-up required
+HGI00383,D106,Migraine,Neurology review,Paracetamol,Neurology,Ananya Pawar,Female,1972-05-21,54,A+,None recorded,Moderate,2025-03-11,Discharged
+HGI00384,D115,Dermatitis,Dermatology review,Topical treatment,Dermatology,Pranav Desai 384,Male,1987-08-26,39,O+,Dairy,High,2025-06-20,Discharged
+HGI00385,D111,Hypertension,Routine cardiac review,Amlodipine,Cardiology,Diya Gowda 385,Female,1993-01-06,33,B+,Unknown,Low,2026-08-15,Under observation
+HGI00386,D105,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Pranav Verma,Female,1951-10-20,75,AB-,Dust,Moderate,2025-11-23,Ongoing treatment
+HGI00387,D115,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Ananya Rao,Male,1956-09-23,70,O-,None recorded,Moderate,2026-07-15,Ongoing treatment
+HGI00388,D101,Urinary tract infection,Clinical review and follow-up,Antibiotic therapy,Urology,Pooja Nair,Male,1988-12-14,37,B-,Peanuts,Moderate,2025-06-10,Follow-up required
+HGI00389,D104,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Ananya Naik,Female,1975-04-04,51,O+,Unknown,Low,2025-11-01,Under observation
+HGI00390,D102,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Diya Rao 390,Other,1950-05-06,76,O-,Peanuts,Low,2026-03-14,Under observation
+HGI00391,D105,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Pooja Desai,Male,1965-04-29,61,A-,Penicillin,Moderate,2026-10-16,Discharged
+HGI00392,D102,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Ananya Hegde 392,Female,2009-04-21,17,AB-,Shellfish,Moderate,2025-09-29,Ongoing treatment
+HGI00393,D108,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Sanjay Verma,Male,1954-01-02,72,B-,Penicillin,High,2025-09-27,Under observation
+HGI00394,D102,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Nisha Iyer,Other,2009-11-18,16,O+,Peanuts,High,2025-04-10,Under observation
+HGI00395,D107,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Kavya Sharma 395,Other,1984-09-23,42,B-,Unknown,Moderate,2026-06-20,Under observation
+HGI00396,D110,Hypothyroidism,Thyroid function monitoring,Levothyroxine,Endocrinology,Pooja Mane,Female,1953-02-11,73,O-,Dust,Low,2026-05-30,Ongoing treatment
+HGI00397,D101,Chronic kidney disease,Renal clinic follow-up,Renal care plan,Nephrology,Diya Chavan,Female,1967-04-17,59,O+,Peanuts,High,2025-05-10,Ongoing treatment
+HGI00398,D106,Coronary artery disease,Cardiac monitoring and lifestyle review,Cardiac care plan,Cardiology,Meera Pawar,Female,2003-05-21,23,O+,Shellfish,High,2025-09-22,Follow-up required
+HGI00399,D108,Coronary artery disease,Cardiac monitoring and lifestyle review,Cardiac care plan,Cardiology,Arjun Chavan 399,Other,1974-10-12,52,O+,Pollen,Moderate,2026-06-17,Ongoing treatment
+HGI00400,D110,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Sahana Khan 400,Female,2000-10-31,26,A-,Penicillin,High,2026-08-26,Follow-up required
+HGI00401,D107,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Varun Chavan,Other,1986-11-12,40,O-,None recorded,Low,2025-09-28,Follow-up required
+HGI00402,D110,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Naveen Nair,Female,1962-11-27,63,O+,Dairy,High,2026-09-26,Ongoing treatment
+HGI00403,D115,Type 2 diabetes,Lifestyle management and follow-up,Metformin,Endocrinology,Pranav Chavan 403,Female,1992-08-19,34,AB-,Penicillin,Moderate,2025-10-03,Follow-up required
+HGI00404,D114,Coronary artery disease,Cardiac monitoring and lifestyle review,Cardiac care plan,Cardiology,Sahana Mishra 404,Female,1994-02-08,32,AB+,Unknown,Moderate,2025-04-11,Follow-up required
+HGI00405,D111,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Neha Shetty 405,Female,1987-05-23,39,O-,Peanuts,Moderate,2026-09-12,Discharged
+HGI00406,D114,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Meera Mehta 406,Other,1996-05-03,30,B+,Pollen,Moderate,2026-01-18,Discharged
+HGI00407,D101,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Nisha Pawar 407,Female,1997-01-13,29,B-,None recorded,Low,2026-08-06,Under observation
+HGI00408,D112,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Vivaan Iyer,Male,1954-07-15,72,AB-,Unknown,High,2026-01-05,Discharged
+HGI00409,D104,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Manoj Joshi 409,Male,1961-02-11,65,O-,Dust,Moderate,2025-02-01,Follow-up required
+HGI00410,D112,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Aarav Gowda 410,Male,1964-09-02,62,A+,Shellfish,Low,2025-09-22,Ongoing treatment
+HGI00411,D114,Coronary artery disease,Cardiac monitoring and lifestyle review,Cardiac care plan,Cardiology,Pooja Mane 411,Other,2001-05-04,25,B-,Peanuts,Moderate,2025-08-08,Discharged
+HGI00412,D108,Osteoarthritis,Physiotherapy and mobility assessment,Physiotherapy,Orthopaedics,Ananya Rao 412,Other,1951-10-20,75,B+,None recorded,Low,2025-01-10,Follow-up required
+HGI00413,D105,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Diya Bhat 413,Male,1977-05-28,49,AB-,Unknown,Moderate,2026-10-21,Ongoing treatment
+HGI00414,D114,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Nisha Jadhav,Other,1977-02-08,49,A-,None recorded,High,2026-06-18,Follow-up required
+HGI00415,D110,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Meera Khan,Male,2008-01-29,18,A-,Unknown,Low,2026-09-01,Follow-up required
+HGI00416,D114,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Naveen Khan,Male,2007-06-22,19,AB+,Peanuts,Low,2025-11-29,Ongoing treatment
+HGI00417,D107,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Diya Sharma,Other,1955-02-04,71,B+,None recorded,High,2026-09-07,Discharged
+HGI00418,D107,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Vivaan Naik,Other,1973-04-10,53,A+,Peanuts,Moderate,2026-03-05,Ongoing treatment
+HGI00419,D113,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Nisha Desai 419,Other,1997-12-18,28,AB-,Penicillin,Low,2026-10-16,Ongoing treatment
+HGI00420,D103,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Anil Gowda 420,Other,1958-10-04,68,B+,Dairy,High,2026-04-28,Under observation
+HGI00421,D112,Migraine,Neurology review,Paracetamol,Neurology,Diya Sharma 421,Male,1981-11-15,45,AB-,Dairy,Moderate,2025-08-17,Follow-up required
+HGI00422,D101,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Sahana Shetty,Male,1960-07-26,66,B-,Pollen,High,2026-04-27,Discharged
+HGI00423,D101,Osteoarthritis,Physiotherapy and mobility assessment,Physiotherapy,Orthopaedics,Shruti Verma 423,Female,1976-10-07,50,B-,Dairy,Moderate,2026-02-28,Discharged
+HGI00424,D113,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Neha Gowda,Male,1978-05-21,48,AB-,Dust,Moderate,2025-07-04,Under observation
+HGI00425,D104,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Vikram Nair 425,Other,1990-07-22,36,B+,Unknown,Low,2025-10-08,Ongoing treatment
+HGI00426,D107,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Ira Patil 426,Male,1988-11-28,37,O-,Shellfish,Low,2026-10-11,Under observation
+HGI00427,D101,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Pooja Mane 427,Other,1967-11-22,58,B-,None recorded,High,2026-01-18,Under observation
+HGI00428,D112,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Karan Mishra 428,Male,1972-04-28,54,B+,Pollen,Moderate,2025-08-20,Follow-up required
+HGI00429,D105,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Sahana Sharma,Male,1955-11-10,71,AB-,Shellfish,High,2025-02-16,Ongoing treatment
+HGI00430,D113,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Arjun Rao,Female,1993-12-23,32,O+,None recorded,Low,2026-01-03,Ongoing treatment
+HGI00431,D112,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Diya Naik,Other,1961-10-09,65,B+,Pollen,Moderate,2025-08-05,Under observation
+HGI00432,D113,Hypothyroidism,Thyroid function monitoring,Levothyroxine,Endocrinology,Priya Shetty,Other,2007-06-13,19,A+,Pollen,High,2025-09-19,Under observation
+HGI00433,D108,Type 2 diabetes,Lifestyle management and follow-up,Metformin,Endocrinology,Vikram Chavan,Female,1960-05-22,66,AB+,Unknown,High,2026-03-03,Ongoing treatment
+HGI00434,D105,Migraine,Neurology review,Paracetamol,Neurology,Rohan Mane,Other,2006-07-20,20,A-,Penicillin,High,2025-01-10,Ongoing treatment
+HGI00435,D112,Hypothyroidism,Thyroid function monitoring,Levothyroxine,Endocrinology,Aadhya Patil,Male,1959-05-31,67,A-,Pollen,Moderate,2026-06-08,Ongoing treatment
+HGI00436,D114,Urinary tract infection,Clinical review and follow-up,Antibiotic therapy,Urology,Sanjay Reddy,Male,1967-12-03,58,O+,Penicillin,Low,2025-09-27,Under observation
+HGI00437,D112,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Deepa Das 437,Male,1994-07-13,32,B-,None recorded,Low,2025-08-01,Under observation
+HGI00438,D111,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Anil Bhat 438,Female,1959-11-28,66,A-,Pollen,High,2026-08-11,Under observation
+HGI00439,D104,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Pooja Rao 439,Male,1972-12-16,53,AB+,Unknown,Low,2026-10-22,Under observation
+HGI00440,D114,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Arjun Sharma,Male,1965-09-03,61,AB-,Shellfish,High,2025-02-10,Under observation
+HGI00441,D114,Hypertension,Blood pressure monitoring,Amlodipine,Cardiology,Ananya Reddy 441,Other,1954-02-12,72,B+,Dairy,Moderate,2025-01-10,Discharged
+HGI00442,D106,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Vivaan Joshi,Female,1974-01-26,52,A-,Shellfish,Moderate,2025-04-06,Discharged
+HGI00443,D113,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Pooja Saxena 443,Other,1984-08-09,42,B+,Pollen,Low,2026-05-05,Under observation
+HGI00444,D107,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Neha Naik 444,Other,1964-04-20,62,O-,Dust,High,2025-04-17,Discharged
+HGI00445,D101,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Varun Khan 445,Male,1982-03-04,44,O-,Pollen,Moderate,2026-09-19,Discharged
+HGI00446,D111,Type 2 diabetes,Lifestyle management and follow-up,Metformin,Endocrinology,Anil Chavan,Female,1955-09-07,71,B-,Dairy,High,2025-09-25,Under observation
+HGI00447,D108,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Diya Pawar 447,Other,2009-05-14,17,O+,Dust,High,2025-09-12,Under observation
+HGI00448,D109,Type 2 diabetes,Lifestyle management and follow-up,Metformin,Endocrinology,Ira Pawar,Male,2007-09-21,19,B+,Pollen,Moderate,2025-06-10,Follow-up required
+HGI00449,D101,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Vikram Khan,Other,1979-09-08,47,O+,Shellfish,Low,2025-10-12,Under observation
+HGI00450,D108,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Ananya Khan,Male,1989-11-07,37,O-,Dairy,Low,2026-08-10,Discharged
+HGI00451,D102,Dermatitis,Dermatology review,Topical treatment,Dermatology,Aishwarya Pawar,Male,2008-08-13,18,A+,None recorded,Low,2025-01-19,Follow-up required
+HGI00452,D104,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Pranav Gowda 452,Male,1995-08-10,31,AB-,None recorded,Low,2026-07-30,Discharged
+HGI00453,D110,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Vivaan Nair 453,Other,2000-04-03,26,AB-,Unknown,Low,2026-09-27,Under observation
+HGI00454,D101,Chronic kidney disease,Renal clinic follow-up,Renal care plan,Nephrology,Sneha Rao 454,Male,2009-02-11,17,AB+,Dairy,High,2025-08-16,Under observation
+HGI00455,D103,Type 2 diabetes,Routine diabetes review,Metformin,Endocrinology,Aarav Khan,Other,1964-09-23,62,O+,Pollen,Moderate,2026-05-20,Ongoing treatment
+HGI00456,D104,Migraine,Neurology review,Paracetamol,Neurology,Shruti Mehta,Female,1960-10-31,66,AB-,Pollen,Moderate,2026-02-07,Under observation
+HGI00457,D102,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Ananya Verma 457,Male,2006-10-24,20,B+,Unknown,Low,2026-08-26,Under observation
+HGI00458,D108,Osteoarthritis,Physiotherapy and mobility assessment,Physiotherapy,Orthopaedics,Karan Mehta,Other,1988-10-30,38,B+,Dust,Low,2026-08-23,Discharged
+HGI00459,D115,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Ananya Das,Other,2003-11-17,22,O+,Shellfish,High,2026-09-13,Ongoing treatment
+HGI00460,D105,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Pranav Saxena,Female,1985-09-11,41,B+,Shellfish,High,2025-12-18,Follow-up required
+HGI00461,D112,Coronary artery disease,Cardiac monitoring and lifestyle review,Cardiac care plan,Cardiology,Kavya Hegde 461,Female,1999-02-23,27,B-,Penicillin,High,2025-11-18,Follow-up required
+HGI00462,D112,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Karan Bhat,Other,2010-04-28,16,AB-,Pollen,Moderate,2025-05-16,Discharged
+HGI00463,D111,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Vivaan Reddy,Male,2001-03-12,25,A+,Pollen,Low,2026-03-04,Discharged
+HGI00464,D104,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Naveen Patil,Female,1954-10-05,72,AB+,Penicillin,Low,2025-02-27,Under observation
+HGI00465,D113,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Manoj Saxena,Male,1976-06-24,50,O-,Pollen,High,2025-07-28,Ongoing treatment
+HGI00466,D107,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Nisha Chavan,Other,2008-01-21,18,AB+,None recorded,Moderate,2026-07-29,Discharged
+HGI00467,D101,Hypothyroidism,Thyroid function monitoring,Levothyroxine,Endocrinology,Neha Chavan 467,Other,1978-01-19,48,AB+,Peanuts,High,2026-07-20,Discharged
+HGI00468,D112,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Pooja Hegde 468,Other,1970-03-27,56,B-,Peanuts,Moderate,2026-10-11,Discharged
+HGI00469,D103,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Sneha Jadhav,Male,1956-09-06,70,A+,Shellfish,Moderate,2025-07-11,Follow-up required
+HGI00470,D114,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Aditya Das,Female,1964-06-09,62,AB-,Unknown,High,2026-08-22,Ongoing treatment
+HGI00471,D110,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Neha Jadhav,Other,1963-10-16,63,AB+,Unknown,High,2025-11-27,Follow-up required
+HGI00472,D104,Hypertension,Blood pressure monitoring,Amlodipine,Cardiology,Diya Khan,Other,1978-07-08,48,A-,Dust,Moderate,2026-06-23,Discharged
+HGI00473,D115,Hypertension,Blood pressure monitoring,Amlodipine,Cardiology,Diya Chavan 473,Other,1981-05-07,45,AB-,Dairy,Moderate,2025-08-15,Follow-up required
+HGI00474,D108,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Diya Mehta,Female,2005-06-20,21,AB-,Unknown,Low,2026-06-28,Ongoing treatment
+HGI00475,D115,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Rohan Patil,Male,1978-10-17,48,AB+,Penicillin,Low,2026-01-26,Follow-up required
+HGI00476,D108,Osteoarthritis,Physiotherapy and mobility assessment,Physiotherapy,Orthopaedics,Pooja Joshi,Male,1995-08-23,31,B-,Dairy,High,2026-04-02,Under observation
+HGI00477,D109,Hypertension,Blood pressure monitoring,Amlodipine,Cardiology,Sahana Gowda,Other,1965-01-07,61,A-,Peanuts,High,2026-07-05,Ongoing treatment
+HGI00478,D104,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Naveen Das 478,Other,1988-01-22,38,A-,Dust,Low,2025-04-17,Discharged
+HGI00479,D102,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Neha Iyer,Female,1979-10-05,47,B+,Penicillin,High,2025-02-08,Under observation
+HGI00480,D107,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Nisha Desai 480,Male,1970-06-04,56,O+,Shellfish,Moderate,2025-09-22,Under observation
+HGI00481,D109,Hypothyroidism,Thyroid function monitoring,Levothyroxine,Endocrinology,Varun Jadhav,Other,2010-05-28,16,A-,None recorded,High,2025-05-02,Under observation
+HGI00482,D105,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Karan Sharma,Other,1995-02-10,31,A-,Penicillin,Moderate,2025-04-19,Discharged
+HGI00483,D108,Hypothyroidism,Thyroid function monitoring,Levothyroxine,Endocrinology,Priya Naik 483,Other,2009-04-11,17,B-,Dust,High,2025-02-01,Discharged
+HGI00484,D111,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Karan Reddy,Male,1998-12-17,27,AB-,None recorded,High,2025-10-30,Ongoing treatment
+HGI00485,D110,Hypertension,Routine cardiac review,Amlodipine,Cardiology,Neha Das 485,Male,1953-09-30,73,A-,Penicillin,Low,2025-01-06,Follow-up required
+HGI00486,D114,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Ishaan Das 486,Female,1987-01-08,39,B+,Peanuts,High,2026-10-24,Follow-up required
+HGI00487,D111,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Karan Gowda,Other,1960-04-13,66,O-,Pollen,Moderate,2025-07-05,Under observation
+HGI00488,D112,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Sahana Mane,Male,1958-10-23,68,AB-,Dust,High,2025-07-22,Ongoing treatment
+HGI00489,D102,Hypertension,Blood pressure monitoring,Amlodipine,Cardiology,Sneha Rao 489,Male,1975-08-01,51,O-,Unknown,Moderate,2026-09-27,Follow-up required
+HGI00490,D110,Dermatitis,Dermatology review,Topical treatment,Dermatology,Pooja Chavan 490,Male,2002-05-30,24,O+,Dust,Low,2025-06-06,Follow-up required
+HGI00491,D107,Migraine,Neurology review,Paracetamol,Neurology,Pranav Pawar,Male,1969-11-15,57,B+,Dairy,Moderate,2026-10-19,Discharged
+HGI00492,D108,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Ira Nair,Female,1982-03-09,44,A-,Penicillin,Low,2025-11-09,Ongoing treatment
+HGI00493,D112,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Kavya Mishra,Female,2006-03-21,20,A+,Shellfish,High,2025-03-20,Ongoing treatment
+HGI00494,D105,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Vikram Saxena,Other,1953-04-16,73,B+,Dairy,Moderate,2026-07-19,Ongoing treatment
+HGI00495,D103,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Pooja Shetty 495,Other,2002-11-24,23,A-,Shellfish,Moderate,2025-10-25,Under observation
+HGI00496,D111,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Ishaan Jadhav,Other,1971-06-07,55,B+,Unknown,Low,2026-09-21,Ongoing treatment
+HGI00497,D112,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Pooja Mane 497,Male,2000-10-05,26,A+,Peanuts,Moderate,2025-05-30,Ongoing treatment
+HGI00498,D104,Hypertension,Blood pressure monitoring,Amlodipine,Cardiology,Ishaan Saxena,Other,1973-09-19,53,B-,Dairy,Moderate,2026-01-14,Discharged
+HGI00499,D101,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Ishaan Rao,Female,1990-10-15,36,AB+,Penicillin,High,2025-02-17,Ongoing treatment
+HGI00500,D106,Hypothyroidism,Thyroid function monitoring,Levothyroxine,Endocrinology,Shruti Chavan 500,Other,2008-08-23,18,AB+,Shellfish,Low,2026-01-23,Discharged
+HGI00501,D113,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Sanjay Kulkarni 501,Other,1980-12-15,45,A+,Dust,Moderate,2026-05-14,Ongoing treatment
+HGI00502,D111,Migraine,Neurology review,Paracetamol,Neurology,Shruti Chavan 502,Female,1956-12-01,69,B+,Dust,Low,2026-06-11,Follow-up required
+HGI00503,D107,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Naveen Kulkarni,Other,1960-08-13,66,A-,Unknown,High,2025-08-24,Discharged
+HGI00504,D103,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Ananya Hegde 504,Female,1968-11-26,57,B-,None recorded,Low,2026-08-28,Ongoing treatment
+HGI00505,D101,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Pranav Joshi,Female,2006-06-24,20,B+,Penicillin,Low,2026-06-09,Discharged
+HGI00506,D101,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Ishaan Gowda,Female,2000-07-25,26,B-,Unknown,High,2026-10-15,Discharged
+HGI00507,D104,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Pooja Mane 507,Other,1993-03-19,33,B+,Dust,High,2025-06-24,Follow-up required
+HGI00508,D110,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Ira Rao 508,Female,1980-09-28,46,O+,Shellfish,Low,2026-04-10,Under observation
+HGI00509,D114,Type 2 diabetes,Routine diabetes review,Metformin,Endocrinology,Priya Joshi,Other,1968-02-26,58,O+,Dust,High,2026-06-20,Under observation
+HGI00510,D110,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Rohan Mane 510,Other,1992-09-10,34,A-,Pollen,Moderate,2026-09-22,Ongoing treatment
+HGI00511,D114,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Vivaan Joshi 511,Other,2004-02-21,22,O+,Shellfish,Moderate,2026-07-07,Under observation
+HGI00512,D104,Dermatitis,Dermatology review,Topical treatment,Dermatology,Anil Rao,Male,1997-07-14,29,AB-,Pollen,Moderate,2026-03-16,Ongoing treatment
+HGI00513,D115,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Meera Nair,Male,1992-10-21,34,O+,Penicillin,Low,2025-08-27,Under observation
+HGI00514,D109,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Vikram Khan 514,Other,1950-08-22,76,A+,Shellfish,High,2026-08-15,Ongoing treatment
+HGI00515,D106,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Varun Mishra 515,Female,1978-05-05,48,O+,Penicillin,Moderate,2026-02-23,Discharged
+HGI00516,D105,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Aarav Hegde,Female,1982-10-21,44,O+,Unknown,Low,2026-09-19,Follow-up required
+HGI00517,D105,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Rahul Das,Other,1999-10-14,27,AB-,Shellfish,High,2026-05-11,Ongoing treatment
+HGI00518,D112,Coronary artery disease,Cardiac monitoring and lifestyle review,Cardiac care plan,Cardiology,Ira Mishra 518,Male,2009-02-23,17,B+,Pollen,Low,2025-05-02,Discharged
+HGI00519,D110,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Aditya Verma 519,Female,1980-05-12,46,O+,None recorded,Low,2026-07-18,Ongoing treatment
+HGI00520,D102,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Anil Saxena 520,Male,2003-11-07,23,B-,Dairy,Low,2026-03-22,Under observation
+HGI00521,D110,Dermatitis,Dermatology review,Topical treatment,Dermatology,Meera Rao,Other,1984-06-24,42,A+,Dust,High,2026-02-15,Discharged
+HGI00522,D114,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Aishwarya Pawar 522,Female,1950-12-17,75,A+,Peanuts,High,2025-07-26,Ongoing treatment
+HGI00523,D104,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Ishaan Mane 523,Female,1953-03-27,73,A-,Penicillin,Moderate,2026-01-04,Follow-up required
+HGI00524,D110,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Neha Kulkarni,Other,1985-06-14,41,A+,Pollen,Low,2026-02-20,Follow-up required
+HGI00525,D106,Dermatitis,Dermatology review,Topical treatment,Dermatology,Sneha Sharma,Male,2000-02-29,26,B-,Peanuts,Moderate,2026-08-20,Discharged
+HGI00526,D103,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Vivaan Desai 526,Other,1950-06-02,76,A-,Pollen,High,2025-09-25,Follow-up required
+HGI00527,D105,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Ira Bhat,Other,1960-07-01,66,O-,Shellfish,High,2026-06-10,Discharged
+HGI00528,D113,Chronic kidney disease,Renal clinic follow-up,Renal care plan,Nephrology,Naveen Mane 528,Other,1971-10-29,55,O-,None recorded,Moderate,2025-12-14,Under observation
+HGI00529,D111,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Deepa Gowda,Other,1956-01-23,70,B-,Dairy,Moderate,2026-01-27,Follow-up required
+HGI00530,D112,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Diya Sharma 530,Female,1998-01-21,28,AB+,Pollen,Moderate,2025-01-10,Follow-up required
+HGI00531,D108,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Rohan Das,Male,1999-10-02,27,B-,Penicillin,Low,2025-07-02,Ongoing treatment
+HGI00532,D112,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Karan Patil,Male,1967-11-30,58,B-,Peanuts,Low,2025-08-29,Ongoing treatment
+HGI00533,D103,Coronary artery disease,Cardiac monitoring and lifestyle review,Cardiac care plan,Cardiology,Meera Chavan,Female,2005-07-01,21,A-,Unknown,High,2025-12-31,Under observation
+HGI00534,D114,Chronic kidney disease,Renal clinic follow-up,Renal care plan,Nephrology,Meera Shetty 534,Male,1998-07-31,28,AB-,Unknown,High,2025-02-13,Follow-up required
+HGI00535,D105,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Pranav Joshi 535,Female,1966-05-29,60,B+,None recorded,High,2026-06-08,Discharged
+HGI00536,D109,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Rahul Naik,Male,1998-07-07,28,B+,Unknown,Low,2025-02-03,Discharged
+HGI00537,D111,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Anil Khan 537,Male,1950-10-03,76,A-,Dairy,Moderate,2025-01-13,Follow-up required
+HGI00538,D104,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Karan Mehta 538,Male,1999-03-20,27,AB-,Dairy,Low,2025-09-27,Discharged
+HGI00539,D112,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Rohan Mishra 539,Male,1968-11-20,58,O+,Penicillin,Moderate,2026-03-06,Ongoing treatment
+HGI00540,D111,Urinary tract infection,Clinical review and follow-up,Antibiotic therapy,Urology,Naveen Reddy 540,Female,1961-10-07,65,AB+,Peanuts,High,2026-08-13,Discharged
+HGI00541,D103,Coronary artery disease,Cardiac monitoring and lifestyle review,Cardiac care plan,Cardiology,Manoj Reddy,Male,1984-03-03,42,A+,Dust,Moderate,2025-07-20,Discharged
+HGI00542,D109,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Priya Mehta,Male,2006-07-31,20,AB+,Penicillin,High,2026-06-14,Under observation
+HGI00543,D101,Hypothyroidism,Thyroid function monitoring,Levothyroxine,Endocrinology,Deepa Shetty,Male,1958-11-18,68,O-,Pollen,Moderate,2025-06-17,Follow-up required
+HGI00544,D109,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Aadhya Nair 544,Male,1982-05-21,44,A+,Shellfish,Low,2026-01-04,Follow-up required
+HGI00545,D104,Coronary artery disease,Cardiac monitoring and lifestyle review,Cardiac care plan,Cardiology,Manoj Verma,Male,2010-12-20,15,AB-,Dairy,High,2026-09-13,Discharged
+HGI00546,D107,Chronic kidney disease,Renal clinic follow-up,Renal care plan,Nephrology,Varun Mishra 546,Male,1990-02-05,36,B+,Dust,High,2025-03-22,Follow-up required
+HGI00547,D110,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Vikram Khan 547,Female,2006-08-20,20,A-,Dust,Moderate,2026-09-20,Ongoing treatment
+HGI00548,D105,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Aditya Shetty,Other,1978-06-06,48,O+,Penicillin,Moderate,2026-10-31,Follow-up required
+HGI00549,D108,Dermatitis,Dermatology review,Topical treatment,Dermatology,Manoj Shetty 549,Female,2002-08-28,24,B+,None recorded,Low,2026-06-18,Ongoing treatment
+HGI00550,D104,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Arjun Patil,Male,1972-07-29,54,A-,Pollen,Low,2025-03-23,Discharged
+HGI00551,D113,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Ira Mane,Other,1954-10-30,72,A-,Pollen,Moderate,2025-01-27,Ongoing treatment
+HGI00552,D105,Hypertension,Blood pressure monitoring,Amlodipine,Cardiology,Anil Jadhav,Female,2008-09-30,18,AB+,Unknown,High,2026-02-04,Ongoing treatment
+HGI00553,D101,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Deepa Joshi,Other,1997-04-04,29,AB-,Dairy,Moderate,2025-06-24,Discharged
+HGI00554,D109,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Arjun Joshi 554,Female,1998-07-01,28,B+,Unknown,High,2025-10-06,Discharged
+HGI00555,D109,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Karan Nair 555,Male,2007-05-26,19,O-,Peanuts,Low,2026-10-17,Discharged
+HGI00556,D105,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Meera Shetty 556,Male,1982-10-25,44,A+,None recorded,High,2026-02-27,Ongoing treatment
+HGI00557,D109,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Aishwarya Reddy,Other,1975-09-23,51,O-,Unknown,Moderate,2026-04-26,Under observation
+HGI00558,D110,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Aarav Mishra,Female,1988-08-13,38,AB-,Peanuts,Moderate,2025-10-27,Discharged
+HGI00559,D112,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Ishaan Nair 559,Male,1972-06-02,54,B-,Penicillin,Low,2025-06-17,Discharged
+HGI00560,D113,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Aishwarya Nair,Male,1971-06-29,55,AB+,Shellfish,Low,2026-06-14,Under observation
+HGI00561,D102,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Shruti Gowda 561,Other,1962-04-04,64,O-,Penicillin,High,2025-10-24,Discharged
+HGI00562,D103,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Aadhya Saxena,Other,1978-10-07,48,A+,Dust,Low,2025-01-20,Follow-up required
+HGI00563,D112,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Ira Iyer,Female,1961-03-21,65,A-,Dust,Low,2026-03-25,Discharged
+HGI00564,D105,Migraine,Neurology review,Paracetamol,Neurology,Aarav Khan 564,Male,1980-09-03,46,O-,None recorded,Moderate,2026-03-07,Under observation
+HGI00565,D105,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Neha Verma,Female,1963-02-09,63,O-,Dust,Low,2025-02-27,Follow-up required
+HGI00566,D102,Coronary artery disease,Cardiac monitoring and lifestyle review,Cardiac care plan,Cardiology,Aishwarya Gowda,Male,1984-03-26,42,O-,Peanuts,High,2025-01-13,Under observation
+HGI00567,D109,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Pranav Mehta 567,Male,1991-05-06,35,O+,Penicillin,Moderate,2025-04-07,Ongoing treatment
+HGI00568,D109,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Sneha Rao 568,Male,1953-10-14,73,O-,Penicillin,Low,2026-07-17,Follow-up required
+HGI00569,D102,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Arjun Rao 569,Other,1954-09-03,72,O+,Dairy,Low,2025-08-12,Ongoing treatment
+HGI00570,D102,Chronic kidney disease,Renal clinic follow-up,Renal care plan,Nephrology,Pooja Naik,Female,1974-10-09,52,A+,None recorded,High,2026-08-22,Discharged
+HGI00571,D106,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Ira Verma,Female,2003-06-28,23,B+,Unknown,Low,2025-06-08,Follow-up required
+HGI00572,D101,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Kavya Jadhav,Other,2006-01-31,20,B+,Pollen,Low,2025-03-03,Discharged
+HGI00573,D113,Migraine,Neurology review,Paracetamol,Neurology,Nisha Bhat 573,Male,1978-06-01,48,B-,None recorded,High,2026-07-26,Discharged
+HGI00574,D115,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Vivaan Mane,Male,1962-02-01,64,O-,Penicillin,High,2025-09-14,Discharged
+HGI00575,D109,Migraine,Neurology review,Paracetamol,Neurology,Anil Mishra 575,Male,2000-11-03,26,O-,Penicillin,High,2025-07-11,Ongoing treatment
+HGI00576,D108,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Diya Gowda 576,Male,1997-08-26,29,AB-,Unknown,Low,2025-06-08,Discharged
+HGI00577,D110,Dermatitis,Dermatology review,Topical treatment,Dermatology,Anil Patil,Other,1966-08-24,60,B-,Dairy,High,2025-01-20,Under observation
+HGI00578,D104,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Priya Verma,Other,1998-05-09,28,B+,Penicillin,Moderate,2026-02-01,Discharged
+HGI00579,D102,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Ira Mishra 579,Female,1978-11-22,47,B+,Dust,Low,2025-04-24,Ongoing treatment
+HGI00580,D102,Hypertension,Blood pressure monitoring,Amlodipine,Cardiology,Pranav Das,Other,1993-07-18,33,O+,Unknown,High,2025-07-16,Follow-up required
+HGI00581,D110,Type 2 diabetes,Routine diabetes review,Metformin,Endocrinology,Pranav Das 581,Female,1982-11-13,44,A+,Peanuts,High,2025-08-15,Discharged
+HGI00582,D113,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Arjun Gowda,Male,1957-03-05,69,O+,Dairy,High,2026-04-25,Under observation
+HGI00583,D109,Coronary artery disease,Cardiac monitoring and lifestyle review,Cardiac care plan,Cardiology,Aadhya Kulkarni,Other,2005-05-07,21,A-,Penicillin,Low,2025-09-30,Ongoing treatment
+HGI00584,D112,Osteoarthritis,Physiotherapy and mobility assessment,Physiotherapy,Orthopaedics,Aditya Bhat,Other,1958-09-18,68,O+,Peanuts,Low,2025-04-14,Ongoing treatment
+HGI00585,D109,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Vivaan Patil,Other,2006-02-06,20,A-,Dairy,High,2025-07-03,Discharged
+HGI00586,D115,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Neha Verma 586,Female,2009-09-06,17,B+,Shellfish,High,2026-03-14,Follow-up required
+HGI00587,D110,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Sanjay Desai,Male,1964-03-11,62,AB-,Dairy,Moderate,2026-07-01,Discharged
+HGI00588,D114,Chronic kidney disease,Renal clinic follow-up,Renal care plan,Nephrology,Kavya Nair,Other,2006-10-24,20,B-,Peanuts,Moderate,2026-03-17,Follow-up required
+HGI00589,D107,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Shruti Bhat 589,Other,1990-08-03,36,A+,Penicillin,High,2026-04-04,Under observation
+HGI00590,D101,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Priya Jadhav,Female,1962-02-13,64,B-,Dairy,Low,2025-11-06,Follow-up required
+HGI00591,D109,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Sneha Mishra,Female,1999-09-03,27,A+,Unknown,Moderate,2026-06-08,Ongoing treatment
+HGI00592,D115,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Aarav Rao,Female,1973-10-10,53,AB+,Penicillin,Low,2026-01-11,Discharged
+HGI00593,D112,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Aishwarya Pawar 593,Male,1969-07-04,57,B+,Unknown,High,2025-03-21,Under observation
+HGI00594,D101,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Ishaan Sharma,Female,2007-08-15,19,A+,Dairy,Moderate,2025-11-04,Discharged
+HGI00595,D112,Hypothyroidism,Thyroid function monitoring,Levothyroxine,Endocrinology,Arjun Iyer 595,Other,1960-10-24,66,O+,None recorded,Moderate,2025-08-21,Under observation
+HGI00596,D103,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Aditya Joshi 596,Other,1998-06-10,28,B-,Dust,Low,2026-08-02,Discharged
+HGI00597,D109,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Pooja Gowda 597,Female,2003-05-24,23,O+,Penicillin,Moderate,2026-08-13,Ongoing treatment
+HGI00598,D108,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Aarav Kulkarni 598,Other,1980-02-28,46,O+,Penicillin,Low,2025-03-26,Discharged
+HGI00599,D113,Osteoarthritis,Physiotherapy and mobility assessment,Physiotherapy,Orthopaedics,Manoj Patil,Male,1988-12-24,37,B-,Unknown,Moderate,2025-05-14,Ongoing treatment
+HGI00600,D104,Osteoarthritis,Physiotherapy and mobility assessment,Physiotherapy,Orthopaedics,Sahana Jadhav,Female,2005-04-06,21,AB+,Shellfish,Moderate,2026-06-21,Under observation
+HGI00601,D107,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Neha Desai 601,Male,2010-04-07,16,B-,Dairy,Moderate,2026-02-28,Under observation
+HGI00602,D106,Chronic kidney disease,Renal clinic follow-up,Renal care plan,Nephrology,Manoj Pawar 602,Other,1977-05-07,49,B+,Unknown,Low,2025-06-23,Ongoing treatment
+HGI00603,D113,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Deepa Rao,Female,1983-07-16,43,A+,Peanuts,High,2025-06-09,Ongoing treatment
+HGI00604,D106,Coronary artery disease,Cardiac monitoring and lifestyle review,Cardiac care plan,Cardiology,Aadhya Khan,Male,1975-10-23,51,O-,Unknown,Low,2025-01-15,Follow-up required
+HGI00605,D104,Migraine,Neurology review,Paracetamol,Neurology,Rahul Pawar,Other,1998-04-08,28,O-,Dust,High,2025-08-05,Under observation
+HGI00606,D101,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Deepa Verma,Female,2002-04-21,24,A+,Penicillin,Low,2026-06-24,Follow-up required
+HGI00607,D101,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Deepa Naik,Male,1991-09-18,35,AB+,Dairy,Low,2026-11-02,Under observation
+HGI00608,D104,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Kavya Naik 608,Other,2008-04-05,18,A-,Dairy,Moderate,2026-01-31,Under observation
+HGI00609,D108,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Neha Pawar,Female,1967-11-04,59,B-,Penicillin,Moderate,2026-05-28,Discharged
+HGI00610,D106,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Meera Kulkarni,Male,1964-02-01,62,AB+,Peanuts,High,2025-01-19,Follow-up required
+HGI00611,D105,Chronic kidney disease,Renal clinic follow-up,Renal care plan,Nephrology,Sneha Naik 611,Female,1955-07-25,71,AB+,Peanuts,Low,2026-10-03,Follow-up required
+HGI00612,D102,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Vikram Joshi,Other,1985-03-30,41,B-,Shellfish,Low,2025-05-21,Ongoing treatment
+HGI00613,D106,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Priya Shetty 613,Other,1978-01-10,48,B+,Peanuts,High,2026-09-12,Ongoing treatment
+HGI00614,D114,Urinary tract infection,Clinical review and follow-up,Antibiotic therapy,Urology,Sahana Desai,Male,1998-07-27,28,B+,Shellfish,Low,2025-07-27,Ongoing treatment
+HGI00615,D109,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Sanjay Khan 615,Female,1956-02-01,70,AB-,Dust,High,2026-07-25,Under observation
+HGI00616,D107,Chronic kidney disease,Renal clinic follow-up,Renal care plan,Nephrology,Sanjay Iyer,Male,1978-08-04,48,AB+,Dust,Low,2026-02-28,Under observation
+HGI00617,D113,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Sneha Das,Other,1966-07-29,60,B-,Peanuts,Low,2025-01-27,Under observation
+HGI00618,D103,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Aarav Khan 618,Other,1957-02-17,69,AB-,Dust,Moderate,2026-05-04,Discharged
+HGI00619,D104,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Karan Iyer,Female,1962-05-04,64,O+,None recorded,Moderate,2025-06-17,Discharged
+HGI00620,D113,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Manoj Kulkarni,Female,2010-03-25,16,B+,Unknown,High,2025-07-27,Discharged
+HGI00621,D115,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Neha Verma 621,Male,1979-02-24,47,O+,None recorded,High,2026-04-14,Discharged
+HGI00622,D110,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Shruti Rao 622,Other,1978-01-27,48,A-,Unknown,Moderate,2026-02-08,Under observation
+HGI00623,D109,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Aadhya Naik,Other,1972-01-17,54,A+,Shellfish,High,2026-06-16,Under observation
+HGI00624,D107,Migraine,Neurology review,Paracetamol,Neurology,Naveen Das 624,Male,1976-02-15,50,O-,Dust,Moderate,2026-03-27,Follow-up required
+HGI00625,D115,Urinary tract infection,Clinical review and follow-up,Antibiotic therapy,Urology,Diya Gowda 625,Male,1954-11-23,72,O-,Pollen,High,2026-06-14,Under observation
+HGI00626,D103,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Sahana Reddy 626,Male,2002-07-10,24,AB-,Unknown,Low,2026-07-14,Ongoing treatment
+HGI00627,D115,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Naveen Saxena 627,Female,2002-12-17,23,AB+,Dairy,High,2025-07-26,Ongoing treatment
+HGI00628,D102,Dermatitis,Dermatology review,Topical treatment,Dermatology,Sanjay Sharma,Other,1961-01-31,65,AB-,Pollen,High,2025-04-04,Discharged
+HGI00629,D103,Dermatitis,Dermatology review,Topical treatment,Dermatology,Ira Jadhav 629,Other,1995-11-27,30,O+,None recorded,Low,2026-09-19,Follow-up required
+HGI00630,D103,Urinary tract infection,Clinical review and follow-up,Antibiotic therapy,Urology,Naveen Das 630,Female,2009-03-03,17,A+,Shellfish,Moderate,2025-06-03,Follow-up required
+HGI00631,D111,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Rohan Das 631,Female,1990-01-13,36,B+,Peanuts,Low,2025-10-23,Follow-up required
+HGI00632,D114,Type 2 diabetes,Lifestyle management and follow-up,Metformin,Endocrinology,Arjun Bhat,Other,1991-02-23,35,A+,Unknown,Low,2026-05-25,Ongoing treatment
+HGI00633,D108,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Ira Shetty 633,Male,2009-03-01,17,A-,None recorded,Low,2026-05-03,Follow-up required
+HGI00634,D114,Urinary tract infection,Clinical review and follow-up,Antibiotic therapy,Urology,Sanjay Patil 634,Female,2006-05-26,20,B+,Dust,Low,2026-07-25,Follow-up required
+HGI00635,D111,Type 2 diabetes,Routine diabetes review,Metformin,Endocrinology,Pooja Joshi 635,Other,1963-01-16,63,AB+,Dairy,Low,2025-02-03,Under observation
+HGI00636,D103,Hypertension,Routine cardiac review,Amlodipine,Cardiology,Priya Iyer,Male,1987-05-29,39,B+,Unknown,High,2025-07-02,Follow-up required
+HGI00637,D113,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Shruti Desai,Male,1953-03-20,73,AB-,Shellfish,Low,2025-04-06,Discharged
+HGI00638,D105,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Shruti Desai 638,Female,1999-05-21,27,A-,Penicillin,Moderate,2025-03-08,Discharged
+HGI00639,D110,Osteoarthritis,Physiotherapy and mobility assessment,Physiotherapy,Orthopaedics,Shruti Reddy 639,Female,1968-10-29,58,A-,Unknown,High,2025-08-03,Follow-up required
+HGI00640,D105,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Kavya Sharma 640,Female,2004-08-15,22,O-,Unknown,Moderate,2025-11-21,Ongoing treatment
+HGI00641,D112,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Rahul Shetty,Female,2004-09-03,22,A+,Pollen,Low,2025-08-27,Discharged
+HGI00642,D113,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Vivaan Gowda,Male,1960-07-31,66,A+,Dairy,Moderate,2025-08-01,Ongoing treatment
+HGI00643,D112,Type 2 diabetes,Lifestyle management and follow-up,Metformin,Endocrinology,Sahana Joshi,Male,2007-06-22,19,A-,Penicillin,Moderate,2025-07-26,Follow-up required
+HGI00644,D111,Chronic kidney disease,Renal clinic follow-up,Renal care plan,Nephrology,Neha Gowda 644,Male,1950-07-20,76,O+,None recorded,Low,2025-04-27,Ongoing treatment
+HGI00645,D115,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Varun Mehta 645,Female,1980-04-26,46,B+,Unknown,Low,2026-05-06,Discharged
+HGI00646,D108,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Aditya Gowda,Other,1998-03-05,28,A+,Penicillin,High,2025-12-10,Follow-up required
+HGI00647,D104,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Rohan Kulkarni,Male,1998-01-28,28,A-,Dust,Moderate,2025-01-20,Under observation
+HGI00648,D109,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Karan Mane,Other,1983-08-31,43,O+,Dust,High,2026-10-04,Under observation
+HGI00649,D112,Coronary artery disease,Cardiac monitoring and lifestyle review,Cardiac care plan,Cardiology,Pranav Nair,Male,1977-08-28,49,O+,Pollen,Moderate,2025-11-19,Ongoing treatment
+HGI00650,D104,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Shruti Mane,Female,1990-07-18,36,A-,Dairy,Low,2025-11-06,Ongoing treatment
+HGI00651,D109,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Pooja Desai 651,Male,1958-04-23,68,B+,Peanuts,Moderate,2026-03-31,Discharged
+HGI00652,D113,Dermatitis,Dermatology review,Topical treatment,Dermatology,Aishwarya Verma,Female,1996-12-23,29,A-,Dust,Low,2025-11-14,Under observation
+HGI00653,D102,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Pooja Chavan 653,Male,1984-10-09,42,A+,Pollen,Moderate,2026-06-19,Discharged
+HGI00654,D109,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Vivaan Mehta 654,Female,1954-02-20,72,AB+,Peanuts,Moderate,2025-04-16,Ongoing treatment
+HGI00655,D109,Migraine,Neurology review,Paracetamol,Neurology,Aishwarya Mane 655,Male,1975-09-17,51,A-,Penicillin,Low,2025-10-11,Ongoing treatment
+HGI00656,D110,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Priya Das 656,Female,1960-04-08,66,AB-,Dairy,Moderate,2025-01-16,Ongoing treatment
+HGI00657,D104,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Nisha Kulkarni,Female,1975-06-01,51,AB+,Dairy,High,2026-08-11,Discharged
+HGI00658,D108,Type 2 diabetes,Routine diabetes review,Metformin,Endocrinology,Varun Shetty,Female,1961-09-02,65,A-,Shellfish,Low,2025-01-30,Under observation
+HGI00659,D112,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Nisha Nair 659,Other,1985-02-28,41,AB-,Penicillin,Moderate,2025-07-03,Ongoing treatment
+HGI00660,D102,Dermatitis,Dermatology review,Topical treatment,Dermatology,Sneha Kulkarni 660,Other,2010-03-10,16,B+,Pollen,High,2026-07-01,Discharged
+HGI00661,D111,Hypertension,Routine cardiac review,Amlodipine,Cardiology,Aadhya Patil 661,Other,1990-11-15,36,O-,Unknown,Low,2025-11-14,Ongoing treatment
+HGI00662,D115,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Rohan Nair,Male,2005-05-07,21,B+,Dairy,Moderate,2025-09-22,Discharged
+HGI00663,D108,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Aditya Gowda 663,Male,1952-09-18,74,O-,Unknown,Low,2025-03-08,Follow-up required
+HGI00664,D110,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Karan Sharma 664,Other,1981-04-11,45,A-,Shellfish,High,2026-09-11,Under observation
+HGI00665,D102,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Aadhya Jadhav,Other,1999-11-23,26,O-,Shellfish,High,2026-10-28,Discharged
+HGI00666,D109,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Nisha Kulkarni 666,Male,2005-09-13,21,O+,Pollen,Moderate,2025-09-07,Ongoing treatment
+HGI00667,D113,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Sneha Gowda,Other,2003-01-07,23,AB-,Peanuts,Low,2026-03-18,Under observation
+HGI00668,D102,Dermatitis,Dermatology review,Topical treatment,Dermatology,Aditya Mane,Male,2001-07-07,25,A-,Unknown,Low,2026-05-14,Follow-up required
+HGI00669,D102,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Manoj Mishra,Male,1956-03-30,70,O-,None recorded,Low,2026-09-05,Ongoing treatment
+HGI00670,D115,Coronary artery disease,Cardiac monitoring and lifestyle review,Cardiac care plan,Cardiology,Rohan Mishra 670,Female,1962-06-19,64,B+,Unknown,High,2026-08-18,Follow-up required
+HGI00671,D108,Hypothyroidism,Thyroid function monitoring,Levothyroxine,Endocrinology,Nisha Das 671,Female,2005-03-24,21,AB-,Penicillin,High,2026-08-15,Follow-up required
+HGI00672,D102,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Sanjay Mishra,Other,1989-01-01,37,O+,Dust,Moderate,2025-12-19,Under observation
+HGI00673,D101,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Rahul Khan 673,Female,1999-03-30,27,AB+,None recorded,Low,2025-02-24,Discharged
+HGI00674,D111,Dermatitis,Dermatology review,Topical treatment,Dermatology,Pranav Kulkarni 674,Other,2002-12-12,23,O+,Shellfish,Moderate,2026-02-08,Discharged
+HGI00675,D108,Osteoarthritis,Physiotherapy and mobility assessment,Physiotherapy,Orthopaedics,Pooja Mehta,Female,1968-12-13,57,O+,Dairy,Moderate,2025-06-27,Ongoing treatment
+HGI00676,D103,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Rahul Mishra,Female,2010-02-11,16,A+,Dust,High,2025-05-09,Discharged
+HGI00677,D102,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Kavya Verma,Other,1989-03-07,37,O+,Unknown,High,2025-05-20,Discharged
+HGI00678,D109,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Aditya Naik,Other,1966-02-17,60,O-,Shellfish,Moderate,2026-04-11,Ongoing treatment
+HGI00679,D101,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Vivaan Sharma,Other,1988-02-09,38,B-,Penicillin,Moderate,2026-09-12,Follow-up required
+HGI00680,D108,Type 2 diabetes,Routine diabetes review,Metformin,Endocrinology,Meera Iyer 680,Male,1953-05-25,73,A-,Unknown,High,2026-08-05,Under observation
+HGI00681,D108,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Pooja Patil 681,Other,1997-03-24,29,A-,Peanuts,Moderate,2025-10-14,Under observation
+HGI00682,D113,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Priya Chavan 682,Other,2006-11-07,20,A+,Dairy,High,2026-07-07,Under observation
+HGI00683,D115,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Vikram Joshi 683,Other,1990-09-25,36,AB-,Shellfish,Moderate,2026-06-09,Follow-up required
+HGI00684,D112,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Rohan Naik,Other,1965-01-10,61,AB+,None recorded,High,2025-02-06,Discharged
+HGI00685,D101,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Rohan Mishra 685,Other,1965-03-03,61,A+,Penicillin,Moderate,2026-08-10,Under observation
+HGI00686,D114,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Karan Das,Male,1995-05-12,31,B+,Penicillin,Moderate,2025-03-20,Follow-up required
+HGI00687,D103,Type 2 diabetes,Routine diabetes review,Metformin,Endocrinology,Sahana Pawar,Other,1960-01-04,66,B+,Unknown,Moderate,2026-09-11,Ongoing treatment
+HGI00688,D103,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Kavya Gowda 688,Male,1971-03-11,55,A-,Dust,High,2026-05-12,Ongoing treatment
+HGI00689,D113,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Nisha Nair 689,Female,1994-06-30,32,O-,Dust,Low,2026-02-27,Follow-up required
+HGI00690,D113,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Rohan Verma,Female,2007-08-15,19,B+,Unknown,Moderate,2025-09-28,Discharged
+HGI00691,D104,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Aditya Sharma 691,Other,1992-09-23,34,O+,Unknown,Moderate,2026-06-30,Ongoing treatment
+HGI00692,D105,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Ira Patil 692,Male,1989-01-01,37,AB-,None recorded,Low,2025-01-13,Follow-up required
+HGI00693,D115,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Manoj Rao,Male,1988-09-26,38,AB+,Penicillin,Low,2026-09-18,Follow-up required
+HGI00694,D108,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Sanjay Das,Other,2002-05-30,24,B-,Dairy,High,2026-02-05,Ongoing treatment
+HGI00695,D111,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Sahana Naik,Female,1999-02-17,27,A+,Shellfish,Low,2025-01-11,Under observation
+HGI00696,D104,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Pranav Khan,Male,1990-01-03,36,B-,None recorded,Low,2025-12-26,Under observation
+HGI00697,D110,Type 2 diabetes,Routine diabetes review,Metformin,Endocrinology,Naveen Mane 697,Female,2003-04-21,23,A-,Pollen,High,2025-08-11,Ongoing treatment
+HGI00698,D110,Hypothyroidism,Thyroid function monitoring,Levothyroxine,Endocrinology,Ishaan Chavan,Female,2008-11-20,17,B+,Penicillin,Moderate,2026-10-26,Discharged
+HGI00699,D108,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Shruti Pawar,Male,1956-10-17,70,AB-,Penicillin,Low,2026-10-17,Under observation
+HGI00700,D107,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Rohan Khan,Female,1955-08-07,71,AB+,Penicillin,Low,2026-01-27,Discharged
+HGI00701,D110,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Pooja Desai 701,Female,1994-02-11,32,O-,Pollen,Low,2025-07-25,Discharged
+HGI00702,D102,Migraine,Neurology review,Paracetamol,Neurology,Ishaan Sharma 702,Other,2005-01-30,21,AB+,Pollen,Low,2026-10-21,Under observation
+HGI00703,D113,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Pranav Iyer,Female,2001-04-04,25,O-,Dust,High,2025-09-14,Under observation
+HGI00704,D105,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Aditya Mane 704,Other,1953-05-24,73,AB-,Shellfish,High,2026-02-04,Under observation
+HGI00705,D107,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Sneha Nair,Other,1994-01-08,32,A-,Peanuts,Low,2026-05-05,Discharged
+HGI00706,D110,Dermatitis,Dermatology review,Topical treatment,Dermatology,Meera Chavan 706,Male,1993-04-01,33,AB+,Shellfish,Low,2025-05-05,Under observation
+HGI00707,D102,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Sanjay Pawar,Male,1997-12-18,28,B-,Dust,High,2025-12-15,Under observation
+HGI00708,D105,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Neha Mehta,Female,2009-04-11,17,AB-,Unknown,Low,2025-07-15,Discharged
+HGI00709,D101,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Aditya Saxena,Female,1966-12-31,59,B-,Unknown,Moderate,2025-05-24,Under observation
+HGI00710,D105,Chronic kidney disease,Renal clinic follow-up,Renal care plan,Nephrology,Anil Bhat 710,Other,1998-06-30,28,O-,None recorded,Low,2026-10-21,Follow-up required
+HGI00711,D107,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Aarav Nair,Female,1980-04-19,46,O-,Dust,High,2025-02-13,Ongoing treatment
+HGI00712,D112,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Ananya Naik 712,Male,1956-06-18,70,A+,Unknown,High,2025-02-07,Under observation
+HGI00713,D101,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Arjun Iyer 713,Other,2008-03-16,18,A+,Penicillin,Low,2025-05-14,Discharged
+HGI00714,D102,Urinary tract infection,Clinical review and follow-up,Antibiotic therapy,Urology,Aishwarya Naik 714,Female,1965-04-25,61,O-,Peanuts,Low,2026-08-29,Ongoing treatment
+HGI00715,D106,Hypothyroidism,Thyroid function monitoring,Levothyroxine,Endocrinology,Aadhya Jadhav 715,Other,1980-04-07,46,B+,Dairy,Low,2026-02-16,Under observation
+HGI00716,D102,Urinary tract infection,Clinical review and follow-up,Antibiotic therapy,Urology,Anil Bhat 716,Male,1965-07-24,61,B+,Shellfish,Low,2025-12-10,Follow-up required
+HGI00717,D104,Osteoarthritis,Physiotherapy and mobility assessment,Physiotherapy,Orthopaedics,Anil Bhat 717,Female,1964-10-20,62,A-,Shellfish,Low,2026-03-26,Under observation
+HGI00718,D101,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Rohan Hegde 718,Female,1993-09-08,33,A-,Penicillin,Moderate,2025-03-24,Discharged
+HGI00719,D103,Dermatitis,Dermatology review,Topical treatment,Dermatology,Manoj Mishra 719,Other,1961-05-21,65,O-,Shellfish,Low,2025-07-31,Ongoing treatment
+HGI00720,D103,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Aarav Sharma,Other,1953-05-17,73,A-,Penicillin,Moderate,2026-09-03,Discharged
+HGI00721,D104,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Diya Saxena,Other,2000-01-14,26,A-,Dairy,High,2025-08-30,Ongoing treatment
+HGI00722,D105,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Rohan Mane 722,Female,2006-03-15,20,A-,Dust,High,2025-08-02,Discharged
+HGI00723,D111,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Priya Bhat 723,Female,1965-10-26,61,AB-,Penicillin,Low,2025-06-13,Discharged
+HGI00724,D113,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Arjun Naik,Female,1979-12-29,46,A-,None recorded,High,2026-09-24,Ongoing treatment
+HGI00725,D109,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Anil Khan 725,Female,1952-08-10,74,B-,Unknown,High,2026-05-12,Follow-up required
+HGI00726,D104,Hypothyroidism,Thyroid function monitoring,Levothyroxine,Endocrinology,Sahana Joshi 726,Male,1967-10-31,59,B-,Pollen,Low,2025-11-30,Discharged
+HGI00727,D115,Coronary artery disease,Cardiac monitoring and lifestyle review,Cardiac care plan,Cardiology,Vikram Das,Female,1967-12-10,58,O-,Unknown,Low,2026-01-20,Discharged
+HGI00728,D108,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Varun Chavan 728,Male,1969-05-24,57,AB-,Dust,Moderate,2026-09-17,Ongoing treatment
+HGI00729,D104,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Sneha Desai 729,Female,1982-03-04,44,A+,None recorded,Moderate,2025-10-04,Ongoing treatment
+HGI00730,D107,Hypertension,Blood pressure monitoring,Amlodipine,Cardiology,Aditya Rao 730,Male,1991-10-07,35,B-,Penicillin,High,2026-04-15,Ongoing treatment
+HGI00731,D115,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Aarav Jadhav 731,Other,2007-03-28,19,B-,Pollen,Moderate,2026-09-19,Discharged
+HGI00732,D108,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Neha Hegde 732,Male,1969-06-02,57,A+,Shellfish,High,2026-08-29,Ongoing treatment
+HGI00733,D110,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Ishaan Reddy 733,Other,1979-05-13,47,B+,None recorded,Moderate,2026-03-21,Under observation
+HGI00734,D101,Type 2 diabetes,Lifestyle management and follow-up,Metformin,Endocrinology,Ananya Sharma,Other,1992-03-23,34,O+,Unknown,High,2026-06-01,Under observation
+HGI00735,D102,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Priya Jadhav 735,Other,1994-06-08,32,O+,Peanuts,Low,2025-09-04,Follow-up required
+HGI00736,D102,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Aadhya Rao,Male,1971-06-13,55,AB+,Dust,High,2026-10-26,Discharged
+HGI00737,D101,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Kavya Nair 737,Male,2001-03-04,25,B+,Shellfish,Low,2026-08-21,Follow-up required
+HGI00738,D101,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Nisha Sharma 738,Male,1991-08-28,35,AB-,None recorded,Moderate,2026-10-11,Discharged
+HGI00739,D109,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Priya Bhat 739,Other,1974-03-16,52,A-,Dairy,High,2026-09-20,Under observation
+HGI00740,D115,Osteoarthritis,Physiotherapy and mobility assessment,Physiotherapy,Orthopaedics,Arjun Desai,Female,2010-07-12,16,O+,Dairy,Moderate,2026-01-08,Under observation
+HGI00741,D111,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Rahul Pawar 741,Other,1982-11-16,44,B-,Dust,Moderate,2025-06-29,Ongoing treatment
+HGI00742,D108,Osteoarthritis,Physiotherapy and mobility assessment,Physiotherapy,Orthopaedics,Priya Patil,Other,1960-03-10,66,B-,Dairy,Moderate,2026-10-27,Follow-up required
+HGI00743,D101,Osteoarthritis,Physiotherapy and mobility assessment,Physiotherapy,Orthopaedics,Naveen Iyer,Male,1987-12-11,38,AB-,Unknown,Moderate,2025-10-11,Under observation
+HGI00744,D115,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Ananya Verma 744,Male,1997-09-20,29,AB-,Pollen,Low,2026-06-30,Discharged
+HGI00745,D115,Hypertension,Blood pressure monitoring,Amlodipine,Cardiology,Sahana Verma,Male,1957-03-12,69,A-,Pollen,Low,2026-02-05,Follow-up required
+HGI00746,D103,Hypertension,Blood pressure monitoring,Amlodipine,Cardiology,Manoj Hegde,Other,1963-04-11,63,A+,Penicillin,Moderate,2026-05-24,Ongoing treatment
+HGI00747,D108,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Ananya Verma 747,Male,1981-02-07,45,B-,Pollen,Low,2026-03-07,Ongoing treatment
+HGI00748,D106,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Manoj Jadhav,Other,1996-08-13,30,AB-,Dairy,Moderate,2026-10-23,Discharged
+HGI00749,D103,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Meera Khan 749,Female,1977-04-13,49,AB+,Peanuts,Moderate,2026-08-04,Follow-up required
+HGI00750,D106,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Aadhya Pawar 750,Male,1954-03-31,72,B+,Dust,High,2025-06-01,Follow-up required
+HGI00751,D103,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Pranav Joshi 751,Female,1965-09-25,61,A+,Dairy,High,2025-06-07,Ongoing treatment
+HGI00752,D103,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Arjun Jadhav,Other,1973-05-13,53,A+,Dairy,Moderate,2026-01-14,Ongoing treatment
+HGI00753,D103,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Pooja Sharma,Female,1990-03-26,36,A+,Shellfish,Moderate,2026-07-07,Ongoing treatment
+HGI00754,D101,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Karan Shetty,Other,1978-09-23,48,AB+,Unknown,Moderate,2025-06-09,Ongoing treatment
+HGI00755,D106,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Deepa Hegde,Other,2000-09-16,26,O-,None recorded,Low,2026-03-29,Under observation
+HGI00756,D110,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Deepa Iyer,Male,1952-03-23,74,AB-,Pollen,Moderate,2026-02-16,Under observation
+HGI00757,D110,Urinary tract infection,Clinical review and follow-up,Antibiotic therapy,Urology,Rahul Mane 757,Male,2007-07-15,19,B-,None recorded,Low,2025-07-19,Discharged
+HGI00758,D109,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Anil Pawar,Female,2010-04-01,16,O-,Dairy,High,2025-03-31,Under observation
+HGI00759,D107,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Rohan Desai 759,Other,2009-10-26,17,O+,Dairy,Moderate,2026-01-05,Follow-up required
+HGI00760,D106,Type 2 diabetes,Lifestyle management and follow-up,Metformin,Endocrinology,Rahul Iyer,Male,1975-07-16,51,A-,Peanuts,High,2025-12-20,Discharged
+HGI00761,D105,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Ishaan Jadhav 761,Other,1987-04-15,39,O+,Shellfish,Low,2026-03-30,Under observation
+HGI00762,D108,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Diya Nair 762,Female,1968-08-22,58,O+,Pollen,Low,2025-11-07,Discharged
+HGI00763,D103,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Pooja Iyer,Other,1974-07-10,52,B+,Peanuts,Low,2026-03-01,Discharged
+HGI00764,D101,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Karan Jadhav 764,Other,1999-09-10,27,AB+,Unknown,High,2026-05-18,Discharged
+HGI00765,D103,Migraine,Neurology review,Paracetamol,Neurology,Pooja Hegde 765,Male,1952-05-29,74,O-,Pollen,High,2025-01-03,Follow-up required
+HGI00766,D115,Hypothyroidism,Thyroid function monitoring,Levothyroxine,Endocrinology,Varun Mishra 766,Female,1966-02-03,60,A-,Penicillin,Moderate,2026-05-19,Under observation
+HGI00767,D108,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Pooja Iyer 767,Male,1982-06-16,44,O-,Pollen,Moderate,2026-08-19,Under observation
+HGI00768,D110,Coronary artery disease,Cardiac monitoring and lifestyle review,Cardiac care plan,Cardiology,Deepa Gowda 768,Female,1973-04-14,53,AB-,Unknown,High,2025-06-16,Ongoing treatment
+HGI00769,D105,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Ira Verma 769,Male,1964-08-26,62,AB-,None recorded,Moderate,2025-02-24,Follow-up required
+HGI00770,D109,Osteoarthritis,Physiotherapy and mobility assessment,Physiotherapy,Orthopaedics,Rahul Joshi 770,Other,2007-04-28,19,B+,Pollen,High,2025-03-20,Ongoing treatment
+HGI00771,D114,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Neha Hegde 771,Male,1978-12-11,47,AB-,Pollen,High,2025-11-20,Follow-up required
+HGI00772,D103,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Vivaan Saxena 772,Male,1962-11-23,63,O-,Shellfish,Moderate,2025-01-14,Ongoing treatment
+HGI00773,D109,Hypertension,Blood pressure monitoring,Amlodipine,Cardiology,Vikram Shetty 773,Female,1969-07-19,57,A-,Shellfish,Moderate,2025-06-08,Under observation
+HGI00774,D108,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Aadhya Joshi,Male,1961-10-10,65,AB-,Dust,Moderate,2025-01-18,Follow-up required
+HGI00775,D112,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Naveen Reddy 775,Female,1977-05-02,49,B+,Dust,High,2025-01-30,Ongoing treatment
+HGI00776,D103,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Anil Bhat 776,Male,1961-03-31,65,A-,Pollen,Low,2025-08-03,Discharged
+HGI00777,D104,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Ishaan Verma 777,Female,1988-09-09,38,A+,Unknown,Low,2025-02-13,Follow-up required
+HGI00778,D111,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Kavya Nair 778,Female,1955-12-11,70,A-,Peanuts,High,2025-11-05,Ongoing treatment
+HGI00779,D101,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Sneha Chavan 779,Female,2010-03-01,16,AB+,Dairy,Moderate,2025-12-26,Ongoing treatment
+HGI00780,D104,Coronary artery disease,Cardiac monitoring and lifestyle review,Cardiac care plan,Cardiology,Vivaan Jadhav,Female,1994-11-30,31,A+,Peanuts,High,2026-09-20,Ongoing treatment
+HGI00781,D101,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Aadhya Saxena 781,Female,1965-05-30,61,O-,Dairy,High,2026-07-05,Ongoing treatment
+HGI00782,D103,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Vivaan Jadhav 782,Male,2010-06-05,16,O+,Peanuts,High,2025-04-20,Ongoing treatment
+HGI00783,D102,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Neha Pawar 783,Female,1960-02-15,66,B+,Unknown,Moderate,2025-11-18,Follow-up required
+HGI00784,D106,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Pooja Hegde 784,Female,1953-08-23,73,O+,Penicillin,Moderate,2025-03-26,Follow-up required
+HGI00785,D109,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Pranav Reddy,Male,1989-10-30,37,O+,Peanuts,Low,2025-08-20,Discharged
+HGI00786,D101,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Rahul Mane 786,Other,1982-12-19,43,A-,Shellfish,Moderate,2025-07-03,Under observation
+HGI00787,D107,Hypertension,Routine cardiac review,Amlodipine,Cardiology,Nisha Mishra,Other,1962-11-11,64,A-,Dust,Low,2026-02-09,Follow-up required
+HGI00788,D110,Migraine,Neurology review,Paracetamol,Neurology,Aishwarya Das,Female,1980-05-19,46,B-,Shellfish,High,2025-07-25,Discharged
+HGI00789,D105,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Aadhya Chavan,Male,2002-03-17,24,O-,Shellfish,Moderate,2026-08-31,Follow-up required
+HGI00790,D102,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Pranav Jadhav,Male,1990-10-15,36,O-,Peanuts,High,2025-04-21,Ongoing treatment
+HGI00791,D114,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Neha Mehta 791,Male,1958-12-08,67,A+,Dust,Moderate,2025-02-24,Follow-up required
+HGI00792,D110,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Pranav Mehta 792,Female,1977-02-28,49,O-,Unknown,Low,2026-09-29,Follow-up required
+HGI00793,D109,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Sahana Iyer,Other,1994-09-02,32,AB-,None recorded,Low,2026-05-18,Discharged
+HGI00794,D108,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Neha Naik 794,Male,1960-09-08,66,O-,Unknown,Low,2026-01-28,Under observation
+HGI00795,D115,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Aarav Reddy 795,Male,1999-12-10,26,O+,Dust,Moderate,2025-11-07,Discharged
+HGI00796,D111,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Neha Reddy,Other,1959-10-25,67,O-,Unknown,High,2026-08-06,Ongoing treatment
+HGI00797,D105,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Kavya Jadhav 797,Other,1955-01-01,71,O+,Dairy,Moderate,2026-02-05,Follow-up required
+HGI00798,D101,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Aishwarya Mehta,Male,1952-07-11,74,AB-,None recorded,High,2026-08-28,Follow-up required
+HGI00799,D106,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Naveen Naik,Male,1958-09-25,68,AB-,None recorded,High,2026-03-15,Ongoing treatment
+HGI00800,D105,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Pooja Bhat 800,Other,1971-01-19,55,A-,Penicillin,Low,2026-10-26,Follow-up required
+HGI00801,D106,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Kavya Mehta,Male,1951-10-08,75,O+,Shellfish,Moderate,2026-07-06,Under observation
+HGI00802,D101,Dermatitis,Dermatology review,Topical treatment,Dermatology,Naveen Saxena 802,Male,1992-02-21,34,O+,Dairy,High,2026-08-26,Under observation
+HGI00803,D112,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Naveen Sharma,Male,1993-10-24,33,O-,Dairy,Low,2025-04-13,Follow-up required
+HGI00804,D108,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Arjun Naik 804,Other,1989-02-11,37,B-,Penicillin,Moderate,2025-07-26,Under observation
+HGI00805,D113,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Karan Joshi 805,Other,2001-06-15,25,A-,Pollen,High,2026-02-16,Follow-up required
+HGI00806,D113,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Sneha Jadhav 806,Male,1956-01-14,70,B-,Dairy,Low,2026-08-04,Follow-up required
+HGI00807,D111,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Kavya Khan,Female,1976-11-27,49,O+,Shellfish,Moderate,2026-03-20,Discharged
+HGI00808,D115,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Pranav Joshi 808,Other,1999-02-15,27,B+,Unknown,Low,2025-07-04,Discharged
+HGI00809,D113,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Meera Das 809,Other,2007-03-26,19,A+,Peanuts,Moderate,2026-06-30,Discharged
+HGI00810,D112,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Karan Mehta 810,Male,1971-07-26,55,O+,Dairy,Low,2025-06-04,Ongoing treatment
+HGI00811,D114,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Aarav Mishra 811,Other,1987-01-01,39,B+,Penicillin,High,2025-10-01,Ongoing treatment
+HGI00812,D103,Hypothyroidism,Thyroid function monitoring,Levothyroxine,Endocrinology,Aditya Desai 812,Female,1971-05-25,55,B-,Penicillin,Moderate,2025-04-27,Discharged
+HGI00813,D111,Osteoarthritis,Physiotherapy and mobility assessment,Physiotherapy,Orthopaedics,Arjun Shetty,Female,1989-02-16,37,B+,Penicillin,Low,2026-03-09,Under observation
+HGI00814,D103,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Kavya Desai,Other,1974-12-03,51,O-,None recorded,Low,2026-07-18,Under observation
+HGI00815,D114,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Priya Jadhav 815,Male,2003-12-22,22,AB-,Pollen,Moderate,2025-11-02,Ongoing treatment
+HGI00816,D112,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Ira Nair 816,Other,1960-01-16,66,AB+,Unknown,Low,2026-08-08,Ongoing treatment
+HGI00817,D106,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Neha Nair,Other,1960-12-20,65,B-,Shellfish,Low,2025-11-17,Ongoing treatment
+HGI00818,D105,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Arjun Reddy 818,Male,1965-09-18,61,AB+,None recorded,Moderate,2025-08-08,Follow-up required
+HGI00819,D109,Dermatitis,Dermatology review,Topical treatment,Dermatology,Rahul Pawar 819,Male,1960-02-19,66,B-,Penicillin,Low,2025-11-21,Follow-up required
+HGI00820,D101,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Aadhya Sharma 820,Other,1982-12-29,43,A+,Peanuts,Moderate,2025-11-12,Discharged
+HGI00821,D115,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Arjun Patil 821,Other,2007-04-29,19,B-,Unknown,Moderate,2026-01-07,Under observation
+HGI00822,D105,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Sahana Pawar 822,Female,1985-04-04,41,AB+,Peanuts,Low,2025-09-19,Discharged
+HGI00823,D107,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Anil Rao 823,Male,1978-06-16,48,A-,Unknown,Moderate,2026-10-22,Discharged
+HGI00824,D115,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Priya Nair 824,Female,1979-11-07,47,AB+,Pollen,Moderate,2026-03-09,Discharged
+HGI00825,D108,Urinary tract infection,Clinical review and follow-up,Antibiotic therapy,Urology,Meera Desai,Female,1999-02-20,27,B+,Unknown,High,2025-12-01,Ongoing treatment
+HGI00826,D111,Type 2 diabetes,Lifestyle management and follow-up,Metformin,Endocrinology,Nisha Desai 826,Male,1985-12-11,40,A-,Pollen,Low,2025-07-24,Ongoing treatment
+HGI00827,D114,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Pranav Shetty,Male,2008-03-29,18,O-,Unknown,High,2025-05-14,Ongoing treatment
+HGI00828,D114,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Naveen Mishra,Male,1965-07-25,61,B-,Pollen,Moderate,2026-08-31,Follow-up required
+HGI00829,D114,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Naveen Khan 829,Female,1985-04-21,41,A+,Peanuts,Low,2026-01-22,Discharged
+HGI00830,D101,Migraine,Neurology review,Paracetamol,Neurology,Diya Jadhav 830,Other,1973-06-27,53,O+,Penicillin,Low,2025-06-22,Under observation
+HGI00831,D102,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Rohan Desai 831,Other,1965-04-06,61,O+,Unknown,High,2026-08-04,Discharged
+HGI00832,D104,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Aditya Mehta 832,Male,1970-02-20,56,O-,Shellfish,Low,2025-07-28,Discharged
+HGI00833,D104,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Rahul Rao 833,Other,1968-07-15,58,B-,Shellfish,Low,2026-09-07,Discharged
+HGI00834,D105,Chronic kidney disease,Renal clinic follow-up,Renal care plan,Nephrology,Priya Verma 834,Female,1963-02-04,63,O-,Peanuts,Moderate,2025-01-30,Discharged
+HGI00835,D103,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Naveen Desai 835,Other,1950-12-05,75,O+,Peanuts,High,2026-04-26,Discharged
+HGI00836,D105,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Varun Mishra 836,Female,1987-12-23,38,A+,None recorded,Moderate,2026-09-04,Ongoing treatment
+HGI00837,D111,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Shruti Reddy 837,Female,1981-10-14,45,AB+,Shellfish,Moderate,2026-09-13,Discharged
+HGI00838,D115,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Sahana Rao 838,Other,1983-04-11,43,B+,Penicillin,Low,2025-05-16,Discharged
+HGI00839,D103,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Aditya Sharma 839,Male,1980-06-06,46,O+,Dust,Moderate,2026-04-25,Under observation
+HGI00840,D108,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Anil Verma 840,Other,1953-12-18,72,AB-,Shellfish,Moderate,2025-05-11,Follow-up required
+HGI00841,D106,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Meera Patil 841,Female,1973-08-30,53,AB-,Unknown,Low,2026-06-14,Discharged
+HGI00842,D101,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Priya Khan 842,Female,1966-12-13,59,A+,Unknown,Moderate,2025-06-02,Ongoing treatment
+HGI00843,D102,Dermatitis,Dermatology review,Topical treatment,Dermatology,Vivaan Verma,Female,1991-11-29,34,O-,Dairy,High,2026-03-23,Discharged
+HGI00844,D114,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Sneha Mehta,Female,1994-03-25,32,AB-,Pollen,Low,2025-04-26,Follow-up required
+HGI00845,D114,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Manoj Desai 845,Other,1965-02-05,61,B-,None recorded,High,2026-06-05,Ongoing treatment
+HGI00846,D113,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Vivaan Reddy 846,Other,1956-11-22,70,A-,Dairy,Low,2025-09-10,Follow-up required
+HGI00847,D106,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Rohan Reddy,Male,1960-12-11,65,B+,None recorded,Low,2026-02-08,Discharged
+HGI00848,D108,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Nisha Patil 848,Other,2009-03-03,17,A+,Dairy,Low,2026-05-07,Discharged
+HGI00849,D104,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Ananya Mane 849,Other,2001-01-23,25,AB+,Dairy,Low,2025-05-13,Under observation
+HGI00850,D102,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Pooja Das 850,Male,2004-01-13,22,B+,Peanuts,Moderate,2026-01-26,Under observation
+HGI00851,D107,Type 2 diabetes,Lifestyle management and follow-up,Metformin,Endocrinology,Rahul Reddy,Male,1968-09-06,58,B+,Pollen,Moderate,2025-06-16,Discharged
+HGI00852,D115,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Arjun Mehta 852,Male,1988-10-15,38,A-,Dairy,High,2025-11-14,Ongoing treatment
+HGI00853,D108,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Rohan Sharma 853,Other,1989-12-18,36,O+,Pollen,Moderate,2026-02-02,Follow-up required
+HGI00854,D111,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Naveen Rao,Female,1966-09-20,60,A+,Dairy,Moderate,2026-03-21,Ongoing treatment
+HGI00855,D109,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Vikram Jadhav 855,Male,1963-11-30,62,O-,Shellfish,Low,2026-05-23,Discharged
+HGI00856,D111,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Shruti Hegde,Female,1963-05-02,63,O+,Penicillin,High,2025-05-11,Under observation
+HGI00857,D109,Osteoarthritis,Physiotherapy and mobility assessment,Physiotherapy,Orthopaedics,Ananya Reddy 857,Other,1956-11-12,70,O+,Shellfish,Low,2025-02-16,Discharged
+HGI00858,D106,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Shruti Desai 858,Other,2000-12-31,25,A-,None recorded,Low,2025-09-17,Discharged
+HGI00859,D101,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Deepa Naik 859,Male,1966-05-07,60,AB+,Dairy,High,2026-02-07,Discharged
+HGI00860,D110,Chronic kidney disease,Renal clinic follow-up,Renal care plan,Nephrology,Ira Patil 860,Male,2010-02-18,16,B+,Peanuts,Low,2026-04-06,Under observation
+HGI00861,D114,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Meera Nair 861,Male,2004-03-11,22,A+,None recorded,Moderate,2025-09-23,Under observation
+HGI00862,D108,Type 2 diabetes,Routine diabetes review,Metformin,Endocrinology,Aditya Bhat 862,Male,1965-05-29,61,O-,Penicillin,High,2026-05-04,Follow-up required
+HGI00863,D113,Dermatitis,Dermatology review,Topical treatment,Dermatology,Sahana Jadhav 863,Female,2010-06-14,16,B+,Dust,Low,2026-02-09,Ongoing treatment
+HGI00864,D114,Hypertension,Blood pressure monitoring,Amlodipine,Cardiology,Ananya Pawar 864,Female,1951-06-05,75,O-,Dust,High,2025-07-12,Ongoing treatment
+HGI00865,D104,Hypothyroidism,Thyroid function monitoring,Levothyroxine,Endocrinology,Meera Jadhav 865,Male,2006-03-02,20,O-,Dust,Moderate,2026-07-06,Discharged
+HGI00866,D115,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Naveen Bhat,Other,1960-06-13,66,O-,Unknown,Moderate,2025-06-20,Under observation
+HGI00867,D104,Coronary artery disease,Cardiac monitoring and lifestyle review,Cardiac care plan,Cardiology,Aadhya Naik 867,Male,1990-04-30,36,O+,None recorded,Moderate,2026-08-23,Under observation
+HGI00868,D107,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Manoj Jadhav 868,Other,2006-07-23,20,AB+,None recorded,Moderate,2026-03-19,Discharged
+HGI00869,D112,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Neha Joshi,Female,1996-01-21,30,A+,None recorded,Moderate,2026-08-29,Follow-up required
+HGI00870,D115,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Neha Reddy 870,Male,1955-09-13,71,A-,Unknown,High,2025-10-02,Follow-up required
+HGI00871,D103,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Ananya Kulkarni,Other,1989-02-19,37,B-,Unknown,Moderate,2025-01-22,Discharged
+HGI00872,D110,Migraine,Neurology review,Paracetamol,Neurology,Pooja Jadhav,Other,1995-07-18,31,O-,Dust,Moderate,2025-08-13,Discharged
+HGI00873,D112,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Ananya Das 873,Male,2010-05-22,16,B+,Peanuts,Moderate,2026-10-31,Under observation
+HGI00874,D103,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Priya Hegde,Female,1993-04-28,33,O-,Pollen,Moderate,2025-05-13,Discharged
+HGI00875,D109,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Meera Saxena 875,Female,1971-01-22,55,AB-,Penicillin,Moderate,2025-08-03,Ongoing treatment
+HGI00876,D113,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Naveen Gowda 876,Male,1995-03-03,31,O+,Pollen,High,2025-02-02,Ongoing treatment
+HGI00877,D108,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Karan Mane 877,Male,2000-06-02,26,AB-,None recorded,High,2025-08-18,Follow-up required
+HGI00878,D110,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Varun Saxena 878,Other,1963-07-25,63,A+,Unknown,Moderate,2026-06-12,Under observation
+HGI00879,D113,Hypertension,Blood pressure monitoring,Amlodipine,Cardiology,Sanjay Verma 879,Other,2004-10-11,22,A+,Pollen,Low,2026-09-17,Under observation
+HGI00880,D103,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Rohan Mehta 880,Other,1968-06-05,58,O-,Unknown,High,2026-01-06,Under observation
+HGI00881,D106,Asthma,Inhaler education and respiratory review,Salbutamol inhaler,Pulmonology,Pranav Das 881,Female,2008-01-20,18,B-,Unknown,Moderate,2026-01-08,Under observation
+HGI00882,D105,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Aadhya Gowda 882,Female,1992-06-30,34,AB+,Dairy,High,2025-12-16,Discharged
+HGI00883,D103,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Aadhya Desai 883,Female,2006-06-21,20,B+,Shellfish,Moderate,2025-09-09,Discharged
+HGI00884,D113,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Naveen Jadhav 884,Female,1991-02-27,35,O-,Dust,Low,2026-06-13,Under observation
+HGI00885,D107,Hypertension,Blood pressure monitoring,Amlodipine,Cardiology,Rahul Sharma 885,Male,1980-05-08,46,A+,Shellfish,Low,2025-11-19,Ongoing treatment
+HGI00886,D111,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Varun Shetty 886,Male,2001-07-19,25,O+,Penicillin,High,2025-03-01,Follow-up required
+HGI00887,D114,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Vikram Jadhav 887,Other,1980-11-16,46,B+,Shellfish,Moderate,2025-01-09,Ongoing treatment
+HGI00888,D113,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Diya Mane,Other,1998-11-04,28,AB-,Shellfish,Low,2026-10-02,Follow-up required
+HGI00889,D106,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Diya Saxena 889,Other,1953-04-26,73,B+,Penicillin,Low,2026-07-05,Under observation
+HGI00890,D109,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Varun Nair,Other,1999-07-03,27,B+,None recorded,Low,2025-11-16,Follow-up required
+HGI00891,D109,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Arjun Chavan 891,Other,1977-04-08,49,A+,Dairy,Moderate,2026-03-09,Follow-up required
+HGI00892,D102,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Diya Iyer,Male,1954-04-14,72,A+,Unknown,Moderate,2026-10-29,Ongoing treatment
+HGI00893,D112,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Nisha Reddy 893,Male,2002-03-06,24,AB+,Penicillin,High,2026-08-03,Ongoing treatment
+HGI00894,D112,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Vikram Verma,Female,1983-11-19,42,AB-,Peanuts,Moderate,2026-06-17,Discharged
+HGI00895,D114,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Vikram Iyer,Female,1963-02-24,63,A-,None recorded,Moderate,2026-03-12,Ongoing treatment
+HGI00896,D102,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Anil Desai 896,Other,1969-04-09,57,O+,Shellfish,Moderate,2026-04-02,Discharged
+HGI00897,D112,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Ira Reddy,Other,1987-12-27,38,O+,Dust,Low,2026-03-27,Ongoing treatment
+HGI00898,D112,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Sahana Chavan,Other,1991-01-24,35,B-,Unknown,Moderate,2025-05-13,Under observation
+HGI00899,D106,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Priya Bhat 899,Other,1964-01-27,62,O+,Pollen,Low,2026-07-27,Follow-up required
+HGI00900,D109,Urinary tract infection,Clinical review and follow-up,Antibiotic therapy,Urology,Diya Bhat 900,Female,1975-12-25,50,AB-,Penicillin,Moderate,2025-02-11,Follow-up required
+HGI00901,D113,Seasonal allergy,Allergy management and review,Cetirizine,General Medicine,Kavya Mehta 901,Female,1993-08-05,33,O+,None recorded,Moderate,2025-01-29,Follow-up required
+HGI00902,D101,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Aarav Mehta,Other,1966-06-05,60,AB-,Pollen,Low,2026-05-16,Discharged
+HGI00903,D110,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Kavya Saxena,Male,2001-05-31,25,O+,Unknown,High,2025-11-14,Ongoing treatment
+HGI00904,D111,Chronic kidney disease,Renal clinic follow-up,Renal care plan,Nephrology,Ira Gowda,Male,1962-06-06,64,O-,Dust,High,2026-06-01,Follow-up required
+HGI00905,D107,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Shruti Khan 905,Female,2006-01-19,20,O+,Dairy,High,2026-10-01,Under observation
+HGI00906,D111,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Aarav Mehta 906,Female,1989-10-02,37,A+,Penicillin,High,2025-10-12,Under observation
+HGI00907,D104,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Meera Verma,Other,2000-03-07,26,B-,Unknown,High,2025-03-29,Under observation
+HGI00908,D103,Hypertension,Blood pressure monitoring,Amlodipine,Cardiology,Vivaan Jadhav 908,Male,2009-01-20,17,B-,Peanuts,High,2026-06-29,Discharged
+HGI00909,D106,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Aarav Mane 909,Other,1997-11-13,29,A+,Unknown,Low,2026-09-14,Follow-up required
+HGI00910,D101,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Aadhya Mishra 910,Male,1966-03-12,60,AB+,Pollen,Low,2026-03-01,Under observation
+HGI00911,D103,Osteoarthritis,Physiotherapy and mobility assessment,Physiotherapy,Orthopaedics,Pooja Kulkarni 911,Male,1965-02-01,61,A-,Dust,Moderate,2025-10-20,Discharged
+HGI00912,D110,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Arjun Pawar 912,Female,1965-03-07,61,A+,None recorded,Moderate,2025-03-02,Discharged
+HGI00913,D107,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Meera Gowda 913,Male,1978-09-18,48,O+,Pollen,Low,2025-05-26,Ongoing treatment
+HGI00914,D104,Migraine,Neurology review,Paracetamol,Neurology,Kavya Hegde 914,Other,2003-07-24,23,O+,Pollen,Moderate,2026-08-24,Under observation
+HGI00915,D107,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Varun Mane,Male,1991-09-14,35,A+,Shellfish,High,2026-07-21,Ongoing treatment
+HGI00916,D109,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Ananya Sharma 916,Female,1951-09-03,75,B+,Penicillin,High,2025-10-03,Discharged
+HGI00917,D109,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Karan Shetty 917,Female,1957-07-12,69,AB-,Dust,Low,2026-10-14,Discharged
+HGI00918,D101,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Vivaan Patil 918,Male,1999-10-22,27,AB+,Dust,Low,2026-04-08,Under observation
+HGI00919,D110,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Rahul Joshi 919,Other,1993-04-05,33,O+,Dairy,High,2025-10-07,Ongoing treatment
+HGI00920,D101,Urinary tract infection,Clinical review and follow-up,Antibiotic therapy,Urology,Vivaan Mane 920,Other,1995-10-14,31,A-,Penicillin,Low,2025-10-16,Discharged
+HGI00921,D112,Dermatitis,Dermatology review,Topical treatment,Dermatology,Ira Jadhav 921,Male,1961-01-12,65,B-,Dairy,High,2025-05-24,Follow-up required
+HGI00922,D105,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Pooja Verma,Other,1973-06-13,53,AB-,Dairy,Low,2026-04-09,Discharged
+HGI00923,D115,Urinary tract infection,Clinical review and follow-up,Antibiotic therapy,Urology,Arjun Chavan 923,Other,1979-06-20,47,A+,Unknown,Low,2025-01-17,Under observation
+HGI00924,D109,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Vikram Mishra 924,Male,1965-07-27,61,A-,Pollen,High,2026-02-28,Under observation
+HGI00925,D111,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Neha Nair 925,Male,2010-04-03,16,O+,Dairy,Moderate,2026-04-01,Ongoing treatment
+HGI00926,D108,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Vikram Kulkarni 926,Female,1950-10-04,76,O-,None recorded,Low,2025-05-08,Under observation
+HGI00927,D104,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Aadhya Rao 927,Other,1975-03-23,51,AB+,Peanuts,Low,2026-01-02,Discharged
+HGI00928,D108,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Arjun Reddy 928,Female,1953-04-20,73,B-,Shellfish,Low,2025-10-15,Follow-up required
+HGI00929,D103,Urinary tract infection,Clinical review and follow-up,Antibiotic therapy,Urology,Rahul Desai 929,Other,1994-11-20,31,B+,Pollen,High,2026-05-21,Ongoing treatment
+HGI00930,D105,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Deepa Patil,Other,1955-11-02,71,AB+,Peanuts,High,2025-05-11,Under observation
+HGI00931,D110,Dermatitis,Dermatology review,Topical treatment,Dermatology,Varun Desai 931,Other,2010-10-21,16,O-,None recorded,Moderate,2026-06-30,Under observation
+HGI00932,D114,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Shruti Patil,Male,1978-12-24,47,A-,Unknown,Moderate,2026-03-19,Follow-up required
+HGI00933,D101,Osteoarthritis,Pain management review,Physiotherapy,Orthopaedics,Sanjay Saxena,Male,1953-11-25,72,O-,Dairy,Low,2025-08-18,Discharged
+HGI00934,D115,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Manoj Iyer 934,Other,1980-01-11,46,B-,Shellfish,Low,2025-03-25,Ongoing treatment
+HGI00935,D105,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Vivaan Rao,Other,1964-10-03,62,A-,None recorded,Moderate,2025-12-04,Discharged
+HGI00936,D113,Chronic kidney disease,Renal clinic follow-up,Renal care plan,Nephrology,Priya Mishra 936,Male,1952-02-27,74,B-,Pollen,Moderate,2026-08-30,Ongoing treatment
+HGI00937,D109,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Manoj Sharma,Female,1954-11-19,72,O-,Pollen,High,2025-12-08,Discharged
+HGI00938,D101,Urinary tract infection,Clinical review and follow-up,Antibiotic therapy,Urology,Sahana Hegde 938,Male,1961-03-14,65,AB-,Pollen,Low,2025-03-29,Under observation
+HGI00939,D105,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Meera Mehta 939,Female,1989-08-24,37,A-,None recorded,High,2025-02-26,Under observation
+HGI00940,D102,Seasonal allergy,Symptom monitoring,Cetirizine,General Medicine,Pooja Chavan 940,Female,1984-03-22,42,A+,Unknown,Moderate,2026-02-16,Discharged
+HGI00941,D110,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Pranav Verma 941,Male,1988-05-29,38,A+,Unknown,High,2026-09-28,Follow-up required
+HGI00942,D102,Urinary tract infection,Clinical review and follow-up,Antibiotic therapy,Urology,Karan Kulkarni,Other,1967-04-09,59,A-,Peanuts,High,2025-04-21,Ongoing treatment
+HGI00943,D106,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Meera Hegde,Male,1995-08-28,31,O-,Dust,Low,2025-09-20,Ongoing treatment
+HGI00944,D103,Chronic kidney disease,Renal clinic follow-up,Renal care plan,Nephrology,Ishaan Gowda 944,Other,1953-12-15,72,O+,Dairy,Moderate,2025-03-03,Ongoing treatment
+HGI00945,D110,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Nisha Mishra 945,Male,1992-02-15,34,AB-,None recorded,High,2025-11-13,Ongoing treatment
+HGI00946,D114,Type 2 diabetes,Routine diabetes review,Metformin,Endocrinology,Rohan Jadhav,Female,1971-04-19,55,O+,Dairy,Low,2026-06-04,Ongoing treatment
+HGI00947,D106,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Kavya Mane,Other,1968-01-21,58,O-,Unknown,High,2025-03-12,Follow-up required
+HGI00948,D106,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Vivaan Patil 948,Male,2001-11-22,24,AB-,Dust,Low,2026-08-03,Discharged
+HGI00949,D104,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Priya Bhat 949,Other,1953-10-14,73,B-,Peanuts,Moderate,2026-05-23,Ongoing treatment
+HGI00950,D113,Migraine,Neurology review,Paracetamol,Neurology,Meera Khan 950,Female,1993-02-17,33,O+,Dust,Low,2025-12-06,Follow-up required
+HGI00951,D101,Type 2 diabetes,Routine diabetes review,Metformin,Endocrinology,Priya Nair 951,Female,1956-08-13,70,B+,Penicillin,Moderate,2026-01-02,Ongoing treatment
+HGI00952,D101,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Nisha Rao,Female,2002-07-18,24,B-,Penicillin,Low,2026-01-04,Ongoing treatment
+HGI00953,D106,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Shruti Sharma 953,Female,1973-07-04,53,B-,None recorded,Low,2025-06-28,Follow-up required
+HGI00954,D114,Vitamin B12 deficiency,Nutrition review and follow-up testing,B12 replacement therapy,General Medicine,Aadhya Desai 954,Male,1959-01-29,67,A-,Dairy,Low,2025-01-22,Follow-up required
+HGI00955,D113,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Shruti Rao 955,Other,1971-07-19,55,B+,Shellfish,High,2026-01-14,Under observation
+HGI00956,D113,Hypertension,Blood pressure monitoring,Amlodipine,Cardiology,Meera Shetty 956,Female,1962-12-16,63,O+,Dairy,Moderate,2025-05-14,Discharged
+HGI00957,D113,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Ananya Saxena,Other,1971-12-10,54,AB+,Dust,Moderate,2025-02-17,Ongoing treatment
+HGI00958,D114,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Priya Das 958,Other,2006-06-22,20,O-,Peanuts,High,2025-10-14,Under observation
+HGI00959,D102,Chronic kidney disease,Kidney function monitoring,Renal care plan,Nephrology,Vikram Rao,Other,1992-03-23,34,O+,Dairy,Moderate,2026-09-22,Discharged
+HGI00960,D109,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Karan Pawar,Other,1978-11-15,48,O-,Unknown,Moderate,2026-01-18,Discharged
+HGI00961,D101,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Rohan Mane 961,Female,2002-05-23,24,B-,Unknown,Low,2026-10-28,Discharged
+HGI00962,D115,Migraine,Neurology review,Paracetamol,Neurology,Aadhya Sharma 962,Other,1977-06-14,49,B+,Dairy,Moderate,2026-03-12,Under observation
+HGI00963,D108,Asthma,Breathing assessment and follow-up,Salbutamol inhaler,Pulmonology,Aishwarya Desai 963,Female,1957-07-16,69,A+,Unknown,High,2025-10-30,Follow-up required
+HGI00964,D107,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Karan Verma,Male,1990-06-23,36,O-,Dairy,Moderate,2026-04-24,Discharged
+HGI00965,D104,Type 2 diabetes,Lifestyle management and follow-up,Metformin,Endocrinology,Kavya Patil,Other,1966-02-10,60,A-,Dairy,Low,2026-03-29,Follow-up required
+HGI00966,D109,Coronary artery disease,Cardiac monitoring and lifestyle review,Cardiac care plan,Cardiology,Ira Iyer 966,Male,1995-01-06,31,B-,Pollen,Low,2026-06-10,Under observation
+HGI00967,D104,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Aditya Sharma 967,Female,1953-06-08,73,AB-,Penicillin,Moderate,2026-07-14,Follow-up required
+HGI00968,D114,Migraine,Neurology review,Paracetamol,Neurology,Ira Bhat 968,Female,2004-03-10,22,AB+,Penicillin,Moderate,2025-05-22,Discharged
+HGI00969,D108,Hypothyroidism,Thyroid function monitoring,Levothyroxine,Endocrinology,Anil Patil 969,Male,2002-01-11,24,B-,Peanuts,High,2025-01-13,Ongoing treatment
+HGI00970,D110,Gastritis,Gastroenterology follow-up,Antacid therapy,Gastroenterology,Ananya Mishra 970,Other,1970-12-20,55,O-,Dairy,Low,2026-06-13,Follow-up required
+HGI00971,D113,Coronary artery disease,Cardiology follow-up,Cardiac care plan,Cardiology,Rahul Shetty 971,Female,1966-11-08,60,O-,Unknown,High,2026-03-16,Under observation
+HGI00972,D114,Iron-deficiency anaemia,Iron therapy review and blood test follow-up,Oral iron therapy,General Medicine,Diya Gowda 972,Male,1962-06-20,64,A+,Unknown,High,2026-08-15,Follow-up required
+HGI00973,D107,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Aditya Hegde 973,Other,1970-03-25,56,AB+,Dairy,High,2026-03-06,Under observation
+HGI00974,D103,Urinary tract infection,Hydration advice and symptom monitoring,Antibiotic therapy,Urology,Pooja Mishra,Other,1952-11-21,74,O+,Shellfish,Low,2025-05-23,Discharged
+HGI00975,D104,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Arjun Mishra 975,Female,1997-12-14,28,AB-,Unknown,High,2026-01-31,Follow-up required
+HGI00976,D111,Hypertension,Routine cardiac review,Amlodipine,Cardiology,Aditya Mane 976,Female,1965-05-19,61,A+,Unknown,Low,2025-04-17,Ongoing treatment
+HGI00977,D105,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Rahul Verma,Female,1956-03-27,70,AB+,Pollen,Moderate,2026-01-31,Under observation
+HGI00978,D103,Iron-deficiency anaemia,Dietary counselling,Oral iron therapy,General Medicine,Pooja Mehta 978,Male,1996-07-09,30,O+,Dust,Low,2025-01-12,Ongoing treatment
+HGI00979,D112,Osteoarthritis,Physiotherapy and mobility assessment,Physiotherapy,Orthopaedics,Shruti Rao 979,Male,1987-07-16,39,B-,Dust,Low,2026-05-05,Follow-up required
+HGI00980,D103,Hypothyroidism,Medication review,Levothyroxine,Endocrinology,Rohan Rao,Other,2009-08-22,17,B-,Unknown,Moderate,2026-05-02,Ongoing treatment
+HGI00981,D102,Type 2 diabetes,Lifestyle management and follow-up,Metformin,Endocrinology,Karan Mishra 981,Other,1962-10-20,64,B-,Dairy,High,2026-04-02,Discharged
+HGI00982,D101,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Ananya Chavan 982,Male,1991-07-06,35,O-,Dairy,High,2026-08-13,Follow-up required
+HGI00983,D107,Hypothyroidism,Thyroid function monitoring,Levothyroxine,Endocrinology,Arjun Iyer 983,Female,2004-12-30,21,O+,Unknown,Moderate,2025-06-29,Ongoing treatment
+HGI00984,D107,Dermatitis,Skin care advice and follow-up,Topical treatment,Dermatology,Ananya Bhat,Female,2001-01-05,25,B+,Penicillin,High,2025-04-08,Follow-up required
+HGI00985,D115,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Nisha Khan 985,Male,1955-12-28,70,A-,Dairy,Low,2025-08-11,Under observation
+HGI00986,D108,Osteoarthritis,Physiotherapy and mobility assessment,Physiotherapy,Orthopaedics,Ira Shetty 986,Male,1979-04-01,47,B-,None recorded,Moderate,2026-02-24,Under observation
+HGI00987,D107,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Karan Joshi 987,Other,2007-04-26,19,O+,Peanuts,Moderate,2026-04-18,Under observation
+HGI00988,D112,Type 2 diabetes,Diet counselling and glucose monitoring,Metformin,Endocrinology,Ira Khan,Male,1972-06-25,54,O-,Unknown,Moderate,2025-04-28,Under observation
+HGI00989,D112,Hypertension,Lifestyle counselling and follow-up,Amlodipine,Cardiology,Aditya Nair,Female,1999-03-15,27,O-,Penicillin,Low,2025-09-06,Ongoing treatment
+HGI00990,D102,Coronary artery disease,Cardiac monitoring and lifestyle review,Cardiac care plan,Cardiology,Vikram Rao 990,Male,1951-08-15,75,A-,Shellfish,Low,2026-09-14,Under observation
+HGI00991,D103,Pneumonia,Supportive care review,Supportive treatment,Pulmonology,Vikram Hegde,Male,1951-01-03,75,B+,Peanuts,High,2025-10-07,Under observation
+HGI00992,D104,Vitamin B12 deficiency,B12 therapy review,B12 replacement therapy,General Medicine,Shruti Mishra 992,Other,2010-07-24,16,A+,Pollen,Moderate,2026-06-30,Follow-up required
+HGI00993,D101,Gastritis,Dietary advice and symptom review,Antacid therapy,Gastroenterology,Vivaan Mishra,Male,1954-09-14,72,B-,Peanuts,Moderate,2026-09-05,Ongoing treatment
+HGI00994,D107,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Ira Naik,Female,1958-03-14,68,AB-,Peanuts,High,2025-01-17,Under observation
+HGI00995,D112,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Manoj Gowda 995,Female,1958-09-01,68,O+,Pollen,Moderate,2025-06-21,Follow-up required
+HGI00996,D110,Osteoarthritis,Physiotherapy and mobility assessment,Physiotherapy,Orthopaedics,Sneha Nair 996,Other,2006-03-26,20,O+,Shellfish,Low,2025-07-14,Ongoing treatment
+HGI00997,D106,Migraine,Symptom management and follow-up,Paracetamol,Neurology,Varun Kulkarni 997,Female,1959-07-02,67,O+,Dairy,Low,2026-01-01,Discharged
+HGI00998,D102,Migraine,Neurology review,Paracetamol,Neurology,Varun Hegde,Other,1991-02-28,35,AB-,None recorded,Low,2025-08-14,Ongoing treatment
+HGI00999,D108,Hypothyroidism,Thyroid function monitoring,Levothyroxine,Endocrinology,Ishaan Gowda 999,Other,1977-01-19,49,B+,Penicillin,Low,2026-09-06,Follow-up required
+HGI01000,D106,Pneumonia,Respiratory monitoring and follow-up,Supportive treatment,Pulmonology,Priya Iyer 1000,Other,1984-11-10,42,AB-,Unknown,Low,2025-05-17,Follow-up required
