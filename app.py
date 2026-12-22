@@ -19,7 +19,7 @@ from pathlib import Path
 st.set_page_config(page_title="HealthGuard IDS", page_icon="🛡️", layout="wide")
 
 DB_PATH = "healthcare_security_demo.db"
-DATA_PATH = "healthcare_records.csv"
+DATA_PATH = "healthcare_records_1000_synthetic.csv"
 AUDIT_KEY_PATH = "audit_hmac.key"
 
 PBKDF2_ITERATIONS = 200_000      # per-user salted PBKDF2-HMAC-SHA256
